@@ -18,6 +18,91 @@
         "valid_min": ""
     },
     "variable_entry": {
+        "a10umDU_tavg-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "Mineral/dust absorption optical depth ~10um (9.26-10.20um LW band)",
+            "modeling_realm": "aerosol",
+            "out_name": "a10umDU",
+            "positive": "",
+            "standard_name": "atmosphere_absorption_optical_thickness_due_to_dust_at_10um",
+            "units": "1"
+        },
+        "abs10um_tavg-u-hxy-u" : {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "Total absorption optical depth ~10um (9.26-10.20um LW band)",
+            "modeling_realm": "aerosol",
+            "out_name": "abs10um",
+            "positive": "",
+            "standard_name": "atmosphere_absorption_optical_thickness_at_10um",
+            "units": "1"
+        },
+        "alh550aer6km_tavg-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time",
+                "lambda550nm"
+            ],
+            "long_name": "Aerosol layer height, 550nm extinction weighted, 0-6km",
+            "modeling_realm": "aerosol",
+            "out_name": "alh550aer6km",
+            "positive": "",
+            "standard_name": "altitude_of_aerosol_layer_in_air_0_to_6km",
+            "units": "km"
+        },
+        "alh550aer10km_tavg-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time",
+                "lambda550nm"
+            ],
+            "long_name": "Aerosol layer height, 550nm extinction weighted, 0-10km",
+            "modeling_realm": "aerosol",
+            "out_name": "alh550aer10km",
+            "positive": "",
+            "standard_name": "altitude_of_aerosol_layer_in_air_0_to_10km",
+            "units": "km"
+        },
+        "abs440aer_tavg-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "lambda440nm"
+            ],
+            "long_name": "Ambient Aerosol Absorption Optical Thickness at 440nm",
+            "modeling_realm": "aerosol",
+            "out_name": "abs440aer",
+            "positive": "",
+            "standard_name": "atmosphere_absorption_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
         "abs550aer_tavg-u-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -31,6 +116,23 @@
             "long_name": "Ambient Aerosol Absorption Optical Thickness at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "abs550aer",
+            "positive": "",
+            "standard_name": "atmosphere_absorption_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
+        "abs870aer_tavg-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "lambda870nm"
+            ],
+            "long_name": "Ambient Aerosol Absorption Optical Thickness at 870nm",
+            "modeling_realm": "aerosol",
+            "out_name": "abs870aer",
             "positive": "",
             "standard_name": "atmosphere_absorption_optical_thickness_due_to_ambient_aerosol_particles",
             "units": "1"
@@ -539,6 +641,23 @@
             "standard_name": "number_concentration_of_ambient_aerosol_particles_in_air",
             "units": "m-3"
         },
+        "conccnpt01_tavg-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "CCN concentration at S=0.1%",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "conccnpt01",
+            "positive": "",
+            "standard_name": "ccn_concentration_at_0.1_percent_supersaturation",
+            "units": "cm-3"
+        },
         "depdust_tavg-u-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -719,6 +838,23 @@
             "standard_name": "volume_extinction_coefficient_in_air_due_to_ambient_aerosol_particles",
             "units": "m-1"
         },
+        "ec550du_tavg-al-hxy-u" : {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean (weighted by downwelling solar radiation)",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "Dust Extinction Coefficient",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "ec550du",
+            "positive": "",
+            "standard_name": "volume_extinction_coefficient_in_air_due_to_dust_ambient_aerosol_particles",
+            "units": "m-1"
+        }, 
         "emiaco_tavg-u-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -1419,6 +1555,22 @@
             "standard_name": "atmosphere_mass_content_of_cloud_liquid_water",
             "units": "kg m-2"
         },
+        "loaddu_tavg-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "Mass loading of Dust Aerosol",
+            "modeling_realm": "aerosol",
+            "out_name": "loaddu",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_dust_dry_aerosol_particles",
+            "units": "kg m-2"
+        },
         "mmraerh2o_tavg-al-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -2056,6 +2208,23 @@
             "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
             "units": "1"
         },
+        "od440aer_tavg-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "lambda440nm"
+            ],
+            "long_name": "Ambient Aerosol Optical Thickness at 440nm",
+            "modeling_realm": "aerosol",
+            "out_name": "od440aer",
+            "positive": "",
+            "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
         "od550aer_tavg-u-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -2069,6 +2238,23 @@
             "long_name": "Ambient Aerosol Optical Thickness at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "od550aer",
+            "positive": "",
+            "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
+        "od870aer_tavg-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time",
+                "lambda870nm"
+            ],
+            "long_name": "Ambient Aerosol Optical Thickness at 870nm",
+            "modeling_realm": "aerosol",
+            "out_name": "od870aer",
             "positive": "",
             "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
             "units": "1"
