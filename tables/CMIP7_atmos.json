@@ -276,6 +276,23 @@
             "standard_name": "cloud_area_fraction_in_atmosphere_layer",
             "units": "%"
         },
+        "cl_tpt-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Percentage Cloud Cover",
+            "modeling_realm": "atmos",
+            "out_name": "cl",
+            "positive": "",
+            "standard_name": "cloud_area_fraction_in_atmosphere_layer",
+            "units": "%"
+        },
         "cl_tpt-al-hs-u": {
             "cell_measures": "",
             "cell_methods": "area: point time: point",
@@ -307,6 +324,54 @@
             "out_name": "clc",
             "positive": "",
             "standard_name": "convective_cloud_area_fraction_in_atmosphere_layer",
+            "units": "%"
+        },
+        "clh_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "High Cloud Area Percentage",
+            "modeling_realm": "atmos",
+            "out_name": "clh",
+            "positive": "",
+            "standard_name": "high_cloud_area_fraction_in_atmosphere_layer",
+            "units": "%"
+        },
+        "cll-tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Low Cloud Area Percentage",
+            "modeling_realm": "atmos",
+            "out_name": "cll",
+            "positive": "",
+            "standard_name": "low_cloud_area_fraction_in_atmosphere_layer",
+            "units": "%"
+        },
+        "clm_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Medium Cloud Area Percentage",
+            "modeling_realm": "atmos",
+            "out_name": "clm",
+            "positive": "",
+            "standard_name": "medium_cloud_area_fraction_in_atmosphere_layer",
             "units": "%"
         },
         "clcalipso_tavg-220hPa-hxy-air": {
@@ -476,6 +541,23 @@
             "standard_name": "mass_fraction_of_cloud_ice_in_air",
             "units": "kg kg-1"
         },
+        "cli_tpt-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Mass Fraction of Cloud Ice",
+            "modeling_realm": "atmos",
+            "out_name": "cli",
+            "positive": "",
+            "standard_name": "mass_fraction_of_cloud_ice_in_air",
+            "units": "kg kg-1"
+        },
         "cli_tpt-al-hs-u": {
             "cell_measures": "",
             "cell_methods": "area: point time: point",
@@ -534,6 +616,22 @@
                 "longitude",
                 "latitude",
                 "time"
+            ],
+            "long_name": "MODIS Ice Cloud Area Percentage",
+            "modeling_realm": "atmos",
+            "out_name": "climodis",
+            "positive": "",
+            "standard_name": "modis_ice_topped_cloud_area_fraction",
+            "units": "%"
+        },
+        "climodis_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
             ],
             "long_name": "MODIS Ice Cloud Area Percentage",
             "modeling_realm": "atmos",
@@ -707,6 +805,38 @@
             "out_name": "clmodis",
             "positive": "",
             "standard_name": "modis_cloud_area_fraction",
+            "units": "%"
+        },
+        "clmodis_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point where air",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "MODIS Cloud Area Percentage",
+            "modeling_realm": "atmos",
+            "out_name": "clmodis",
+            "positive": "",
+            "standard_name": "modis_cloud_area_fraction",
+            "units": "%"
+        },
+        "clmmodis_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "MODIS Mid-level Cloud Fraction",
+            "modeling_realm": "atmos",
+            "out_name": "clmmodis",
+            "positive": "",
+            "standard_name": "modis_mid_level_cloud_area_fraction",
             "units": "%"
         },
         "clhmodis_tpt-u-hxy-u": {
@@ -980,6 +1110,22 @@
             "dimensions": [
                 "longitude",
                 "latitude",
+                "time1"
+            ],
+            "long_name": "ISCCP Total Cloud Cover Percentage",
+            "modeling_realm": "atmos",
+            "out_name": "cltisccp",
+            "positive": "",
+            "standard_name": "cloud_area_fraction",
+            "units": "%"
+        },
+        "cltisccp_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
                 "time"
             ],
             "long_name": "ISCCP Total Cloud Cover Percentage",
@@ -1039,6 +1185,23 @@
             "standard_name": "mass_fraction_of_cloud_liquid_water_in_air",
             "units": "kg kg-1"
         },
+        "clw_tpt-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Mass Fraction of Cloud Liquid Water",
+            "modeling_realm": "atmos",
+            "out_name": "clw",
+            "positive": "",
+            "standard_name": "mass_fraction_of_cloud_liquid_water_in_air",
+            "units": "kg kg-1"
+        },
         "clw_tpt-al-hs-u": {
             "cell_measures": "",
             "cell_methods": "area: point time: point",
@@ -1090,6 +1253,22 @@
             "units": "1"
         },
         "clwmodis_tavg-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "MODIS Liquid Cloud Percentage",
+            "modeling_realm": "atmos",
+            "out_name": "clwmodis",
+            "positive": "",
+            "standard_name": "modis_liquid_topped_cloud_area_fraction",
+            "units": "%"
+        },
+        "clwmodis_tpt-u-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
             "comment": "",
@@ -1389,8 +1568,7 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "alevel",
-                "time"
+                "time1"
             ],
             "long_name": "MODIS ice cloud optical depth",
             "modeling_realm": "atmos",
@@ -1406,12 +1584,27 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "alevel",
-                "time"
+                "time1"
             ],
             "long_name": "MODIS liquid cloud optical depth",
             "modeling_realm": "atmos",
             "out_name": "dtaulicmodis",
+            "positive": "",
+            "standard_name": "modis_cloud_optical_depth",
+            "units": "1"
+        },
+        "dtaumodis_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "MODIS Total Cloud Optical Depth",
+            "modeling_realm": "atmos",
+            "out_name": "dtaumodis",
             "positive": "",
             "standard_name": "modis_cloud_optical_depth",
             "units": "1"
@@ -1669,6 +1862,23 @@
             "positive": "",
             "standard_name": "surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_natural_sources",
             "units": "kg m-2 s-1"
+        },
+        "fice_tpt-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Fractional ice content within cloud",
+            "modeling_realm": "atmos",
+            "out_name": "fice",
+            "positive": "",
+            "standard_name": "freq_ice_cloud",
+            "units": "fraction"
         },
         "hfdsnb_tavg-u-hxy-lnd": {
             "cell_measures": "",
@@ -2279,6 +2489,22 @@
             "standard_name": "modis_cloud_ice_water_path",
             "units": "kg m-2"
         },
+        "iwpmodis_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "MODIS Ice Water Path",
+            "modeling_realm": "atmos",
+            "out_name": "iwpmodis",
+            "positive": "",
+            "standard_name": "modis_cloud_ice_water_path",
+            "units": "kg m-2"
+        },
         "icnumcldtop_tavg-u-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -2289,6 +2515,22 @@
                 "time"
             ],
             "long_name": "Average Cloud Top Ice number concentration",
+            "modeling_realm": "atmos",
+            "out_name": "icnumcldtop",
+            "positive": "",
+            "standard_name": "cloud_top_ice_number_concentration",
+            "units": "m-3"
+        },
+        "icnumcldtop_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Instantaneous Cloud Top Ice number concentration",
             "modeling_realm": "atmos",
             "out_name": "icnumcldtop",
             "positive": "",
@@ -2311,6 +2553,38 @@
             "positive": "",
             "standard_name": "cloud_ice_number_concentration",
             "units": "m-3"
+        },
+        "lwpmodis_tavg-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "MODIS Liquid Water Path",
+            "modeling_realm": "atmos",
+            "out_name": "lwpmodis",
+            "positive": "",
+            "standard_name": "modis_cloud_liquid_water_path",
+            "units": "kg m-2"
+        },
+        "lwpmodis_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "MODIS Liquid Water Path",
+            "modeling_realm": "atmos",
+            "out_name": "lwpmodis",
+            "positive": "",
+            "standard_name": "modis_cloud_liquid_water_path",
+            "units": "kg m-2"
         },
         "liqnumcld_tavg-al-hxy-u": {
             "cell_measures": "",
@@ -2605,6 +2879,40 @@
             "standard_name": "atmosphere_updraft_convective_mass_flux",
             "units": "kg m-2 s-1"
         },
+        "numice_tpt-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Gridbox average Ice Number Concentration",
+            "modeling_realm": "atmos",
+            "out_name": "numice",
+            "positive": "",
+            "standard_name": "cloud_ice_number_concentration",
+            "units": "m-3"
+        },
+        "numliq_tpt-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Gridbox average Liquid Number Concentration",
+            "modeling_realm": "atmos",
+            "out_name": "numliq",
+            "positive": "",
+            "standard_name": "cloud_liquid_number_concentration",
+            "units": "m-3"
+        },
         "noaahi2m_tavg-h2m-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -2638,6 +2946,38 @@
             "positive": "",
             "standard_name": "heat_index_of_air_temperature",
             "units": "degC"
+        },
+        "ndnumcldtop_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Cloud Droplet Number Concentration at cloud top",
+            "modeling_realm": "aerosol atmos atmosChem",
+            "out_name": "ndnumcldtop",
+            "positive": "",
+            "standard_name": "number_concentration_of_liquid_water_particles_at_cloud_top",
+            "units": "m-3"
+        },
+        "ndnumcldtopb_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Cloud Droplet Number Concentration at cloud top (Bennartz)",
+            "modeling_realm": "aerosol atmos atmosChem",
+            "out_name": "ndnumcldtopb",
+            "positive": "",
+            "standard_name": "number_concentration_of_liquid_water_particles_at_cloud_top",
+            "units": "m-3"
         },
         "parasolRefl_tavg-u-hxy-sea": {
             "cell_measures": "",
@@ -3335,7 +3675,7 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "time"
+                "time1"
             ],
             "long_name": "MODIS Ice Cloud Particle Size*CLIMODIS",
             "modeling_realm": "atmos atmosChem aerosol",
@@ -3344,14 +3684,14 @@
             "standard_name": "modis_ice_cloud_particle_effective_radius",
             "units": "m"
         },
-        "refflicmodus_tpt-u-hxy-u": {
+        "refflicmodis_tpt-u-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: mean time: point",
             "comment": "",
             "dimensions": [
                 "longitude",
                 "latitude",
-                "time"
+                "time1"
             ],
             "long_name": "MODIS Liquid Cloud Particle Size*CLIMODIS",
             "modeling_realm": "atmos atmosChem aerosol",

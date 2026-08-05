@@ -68,6 +68,24 @@
             "standard_name": "altitude_of_aerosol_layer_in_air_0_to_6km",
             "units": "km"
         },
+        "alh550aer6km_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1",
+                "lambda550nm"
+            ],
+            "long_name": "Aerosol layer height, 550nm extinction weighted, 0-6km",
+            "modeling_realm": "aerosol",
+            "out_name": "alh550aer6km",
+            "positive": "",
+            "standard_name": "altitude_of_aerosol_layer_in_air_0_to_6km",
+            "units": "km"
+        },
         "alh550aer10km_tavg-u-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -408,6 +426,22 @@
             "standard_name": "number_concentration_of_cloud_condensation_nuclei_at_stp_in_air",
             "units": "m-3"
         },
+        "ccn_tpt-u-hxy-ccl": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point where convective_cloud (mean over the portion of the cell containing liquid topped cloud, as seen from top of atmosphere)",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Cloud Condensation Nuclei Concentration at Liquid Cloud Top",
+            "modeling_realm": "aerosol",
+            "out_name": "ccn",
+            "positive": "",
+            "standard_name": "number_concentration_of_cloud_condensation_nuclei_at_stp_in_air",
+            "units": "m-3"
+        },
         "ccnp02_tavg-al-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -442,6 +476,154 @@
             "positive": "",
             "standard_name": "number_concentration_of_cloud_liquid_water_particles_in_air",
             "units": "m-3"
+        },
+        "cdnc_tpt-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Cloud Liquid Droplet Number Concentration",
+            "modeling_realm": "aerosol",
+            "out_name": "cdnc",
+            "positive": "",
+            "standard_name": "number_concentration_of_cloud_liquid_water_particles_in_air",
+            "units": "m-3"
+        },
+
+        "freqliqfrac_tavg-u-hxy-u" : {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "Fractional occurrence of liquid",
+            "modeling_realm": "aerosol",
+            "out_name": "freqliqfrac",
+            "positive": "",
+            "standard_name": "fractional_of_occurrence_of_liquid",
+            "units": "fraction"
+        },
+        "freqliqfrac_tpt-u-hxy-u" : {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Fractional occurrence of liquid",
+            "modeling_realm": "aerosol",
+            "out_name": "freqliqfrac",
+            "positive": "",
+            "standard_name": "fractional_of_occurrence_of_liquid",
+            "units": "fraction"
+        },
+        "freqicefrac_tpt-u-hxy-u" : {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Fractional occurrence of ice",
+            "modeling_realm": "aerosol",
+            "out_name": "freqicefrac",
+            "positive": "",
+            "standard_name": "fractional_of_occurrence_of_ice",
+            "units": "fraction"
+        },
+        "freqicefrac_tavg-u-hxy-u" : {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "Fractional occurrence of ice",
+            "modeling_realm": "aerosol",
+            "out_name": "freqicefrac",
+            "positive": "",
+            "standard_name": "fractional_of_occurrence_of_ice",
+            "units": "fraction"
+        },
+        "fctl_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Fractional occurrence of cloud top liquid",
+            "modeling_realm": "aerosol",
+            "out_name": "fctl",
+            "positive": "",
+            "standard_name": "fractional_of_occurrence_of_cloud_top_liquid",
+            "units": "fraction"
+        },
+        "fctlb_tpt-u-hxy-u": {
+            
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Fractional occurrence of cloud top liquid below Bennartz",
+            "modeling_realm": "aerosol",
+            "out_name": "fctlb",
+            "positive": "",
+            "standard_name": "fractional_of_occurrence_of_cloud_top_liquid_below_bennartz",
+            "units": "fraction"
+        },
+        "fcti_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Fractional occurrence of cloud top ice",
+            "modeling_realm": "aerosol",
+            "out_name": "fcti",
+            "positive": "",
+            "standard_name": "fractional_of_occurrence_of_cloud_top_ice",
+            "units": "fraction"
+        },
+        "deltah_tpt-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Layer thickness in km",
+            "units": "km",
+            "modeling_realm": "aerosol",
+            "out_name": "deltah",
+            "positive": "",
+            "standard_name": "layer_thickness"
         },
         "cfc114_tavg-al-hxy-u": {
             "cell_measures": "",
@@ -650,6 +832,23 @@
                 "latitude",
                 "alevel",
                 "time"
+            ],
+            "long_name": "CCN concentration at S=0.1%",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "conccnpt01",
+            "positive": "",
+            "standard_name": "ccn_concentration_at_0.1_percent_supersaturation",
+            "units": "cm-3"
+        },
+        "conccnpt01_tpt-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
             ],
             "long_name": "CCN concentration at S=0.1%",
             "modeling_realm": "aerosol atmosChem",
@@ -1688,6 +1887,23 @@
             "standard_name": "mass_fraction_of_dust_dry_aerosol_particles_in_air",
             "units": "kg kg-1"
         },
+        "mmrdust_tpt-al-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Dust Aerosol Mass Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "mmrdust",
+            "positive": "",
+            "standard_name": "mass_fraction_of_dust_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
         "mmrdust_tavg-h2m-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -2225,6 +2441,23 @@
             "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
             "units": "1"
         },
+        "od440aer_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1",
+                "lambda440nm"
+            ],
+            "long_name": "Ambient Aerosol Optical Thickness at 440nm",
+            "modeling_realm": "aerosol",
+            "out_name": "od440aer",
+            "positive": "",
+            "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
         "od550aer_tavg-u-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -2242,6 +2475,23 @@
             "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
             "units": "1"
         },
+        "od550aer_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1",
+                "lambda550nm"
+            ],
+            "long_name": "Ambient Aerosol Optical Thickness at 550nm",
+            "modeling_realm": "aerosol",
+            "out_name": "od550aer",
+            "positive": "",
+            "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
         "od870aer_tavg-u-hxy-u": {
             "cell_measures": "",
             "cell_methods": "area: time: mean",
@@ -2250,6 +2500,23 @@
                 "longitude",
                 "latitude",
                 "time",
+                "lambda870nm"
+            ],
+            "long_name": "Ambient Aerosol Optical Thickness at 870nm",
+            "modeling_realm": "aerosol",
+            "out_name": "od870aer",
+            "positive": "",
+            "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
+        "od870aer_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1",
                 "lambda870nm"
             ],
             "long_name": "Ambient Aerosol Optical Thickness at 870nm",
@@ -2335,6 +2602,23 @@
                 "longitude",
                 "latitude",
                 "time",
+                "lambda550nm"
+            ],
+            "long_name": "Dust Optical Thickness at 550nm",
+            "modeling_realm": "aerosol",
+            "out_name": "od550dust",
+            "positive": "",
+            "standard_name": "atmosphere_optical_thickness_due_to_dust_ambient_aerosol_particles",
+            "units": "1"
+        },
+        "od550dust_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1",
                 "lambda550nm"
             ],
             "long_name": "Dust Optical Thickness at 550nm",
@@ -2560,6 +2844,39 @@
             "out_name": "reffccwctop",
             "positive": "",
             "standard_name": "effective_radius_of_cloud_condensed_water_particles_at_cloud_top",
+            "units": "m"
+        },
+        "reffcclctop_tpt-u-hxy-cl": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Cloud-Top Effective Radius of Liquid Cloud at Cloud Top",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "reffcclctop",
+            "positive": "",
+            "standard_name": "effective_radius_of_cloud_liquid_water_particles_at_cloud_top",
+            "units": "m"
+        },
+
+        "reffccitop_tpt-u-hxy-cl": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1"
+            ],
+            "long_name": "Cloud-Top Effective Radius of Ice Cloud at Ice Cloud Top",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "reffccitop",
+            "positive": "",
+            "standard_name": "effective_radius_of_cloud_ice_particles_at_cloud_top",
             "units": "m"
         },
         "reffclwtop_tavg-u-hxy-cl": {
