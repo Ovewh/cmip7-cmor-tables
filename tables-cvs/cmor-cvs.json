@@ -1383,12 +1383,8 @@
                     "SATACI"
                 ],
                 "description": "Baseline simulation for the SATACI activity. This simulation is used to assess the impact of different aerosol-cloud interaction parameterizations on climate projections.",
-                "parent_activity_id": [
-                    "SATACI"
-                ],
-                "parent_experiment_id": [
-                    "sataci-base"
-                ]
+                "parent_activity_id": [],
+                "parent_experiment_id": []
             }
         },
         "forcing_index": [

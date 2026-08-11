@@ -57,7 +57,6 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "alevel",
                 "time",
                 "lambda550nm"
             ],
@@ -75,7 +74,6 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "alevel",
                 "time1",
                 "lambda550nm"
             ],
@@ -93,8 +91,24 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "alevel",
                 "time",
+                "lambda550nm"
+            ],
+            "long_name": "Aerosol layer height, 550nm extinction weighted, 0-10km",
+            "modeling_realm": "aerosol",
+            "out_name": "alh550aer10km",
+            "positive": "",
+            "standard_name": "altitude_of_aerosol_layer_in_air_0_to_10km",
+            "units": "km"
+        },
+        "alh550aer10km_tpt-u-hxy-u": {
+            "cell_measures": "",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time1",
                 "lambda550nm"
             ],
             "long_name": "Aerosol layer height, 550nm extinction weighted, 0-10km",
