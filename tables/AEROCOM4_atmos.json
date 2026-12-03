@@ -1,0 +1,253 @@
+{
+    "Header": {
+        "Conventions": "CF-1.12",
+        "checksum": "",
+        "cmor_version": "3.15",
+        "generic_levels": "alevel alevhalf",
+        "int_missing_value": "-999",
+        "missing_value": "1e20",
+        "ok_max_mean_abs": "",
+        "ok_min_mean_abs": "",
+        "positive": "",
+        "product": "model-output",
+        "realm": "atmos",
+        "table_date": "2026-11-19 11:22:16",
+        "table_id": "AEROCOM4_atmos",
+        "type": "real",
+        "valid_max": "",
+        "valid_min": ""
+    },
+    "axis_entry": {},
+    "variable_entry": {
+        "cldhgh_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "cldhgh",
+            "modeling_realm": "atmos",
+            "out_name": "cldhgh",
+            "positive": "",
+            "standard_name": "high_type_cloud_area_fraction",
+            "units": "1"
+        },
+        "cldlow_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "cldlow",
+            "modeling_realm": "atmos",
+            "out_name": "cldlow",
+            "positive": "",
+            "standard_name": "low_type_cloud_area_fraction",
+            "units": "1"
+        },
+        "cldmed_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "cldmed",
+            "modeling_realm": "atmos",
+            "out_name": "cldmed",
+            "positive": "",
+            "standard_name": "medium_type_cloud_area_fraction",
+            "units": "1"
+        },
+        "dh_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "dh",
+            "modeling_realm": "atmos",
+            "out_name": "dh",
+            "positive": "",
+            "standard_name": "cell_thickness",
+            "units": "m"
+        },
+        "hur_tavg-200hPa-hxy-air": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "p200",
+                "time"
+            ],
+            "long_name": "Relative humidity at 700 hPa",
+            "modeling_realm": "atmos",
+            "out_name": "hur",
+            "positive": "",
+            "standard_name": "relative_humidity",
+            "units": "%"
+        },
+        "iccice_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Ed ?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "icc",
+            "modeling_realm": "atmos",
+            "out_name": "iccice",
+            "positive": "",
+            "standard_name": "cloud_area_fraction",
+            "units": "1"
+        },
+        "iccliq_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Ed?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "icc",
+            "modeling_realm": "atmos",
+            "out_name": "iccliq",
+            "positive": "",
+            "standard_name": "cloud_area_fraction",
+            "units": "1"
+        },
+        "icncvert_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Ed ?; In-cloud cloud-top ice crystal number",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "icnc_vert",
+            "modeling_realm": "atmos",
+            "out_name": "icncvert",
+            "positive": "",
+            "standard_name": "atmosphere_number_content_of_ice_crystals",
+            "units": "m-2"
+        },
+        "mcu_tavg-500hPa-hxy-air": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "p500",
+                "time"
+            ],
+            "long_name": "Convective Updraft Mass Flux",
+            "modeling_realm": "atmos",
+            "out_name": "mcu",
+            "positive": "up",
+            "standard_name": "atmosphere_updraft_convective_mass_flux",
+            "units": "kg m-2 s-1"
+        },
+        "reffclitop_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "reffclitop",
+            "modeling_realm": "atmos",
+            "out_name": "reffclitop",
+            "positive": "",
+            "standard_name": "effective_radius_of_stratiform_cloud_ice_particles",
+            "units": "um"
+        },
+        "rho_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "rho",
+            "modeling_realm": "atmos",
+            "out_name": "rho",
+            "positive": "",
+            "standard_name": "air_density",
+            "units": "kg m-3"
+        },
+        "shiptracknd_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Johannes?; Cloud-top droplet number in the ship-track aerosol perturbation",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "shiptrack_nd",
+            "modeling_realm": "atmos",
+            "out_name": "shiptracknd",
+            "positive": "",
+            "standard_name": "atmosphere_number_content_of_cloud_droplets",
+            "units": "m-2"
+        },
+        "ua_tavg-200hPa-hxy-air": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "p200",
+                "time"
+            ],
+            "long_name": "3-hourly u-wind at 100m",
+            "modeling_realm": "atmos",
+            "out_name": "ua",
+            "positive": "",
+            "standard_name": "eastward_wind",
+            "units": "m s-1"
+        },
+        "va_tavg-200hPa-hxy-air": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "p200",
+                "time"
+            ],
+            "long_name": "3-hourly v-wind at 100m",
+            "modeling_realm": "atmos",
+            "out_name": "va",
+            "positive": "",
+            "standard_name": "northward_wind",
+            "units": "m s-1"
+        }
+    }
+}

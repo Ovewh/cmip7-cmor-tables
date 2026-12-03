@@ -1,0 +1,55 @@
+{
+    "activity_id": {
+        "aerocom4": "The AeroCom-project is an open international initiative of scientists interested in the advancement of the understanding of the global aerosol and its impact on climate. "
+    },
+    "experiment_id": {
+        "AP4-CTRL-PI-NudTran": {
+            "activity_id" : ["aerocom4", "SATACI"],
+            "description" : "Transient nudged, with Pre-industrial aerosol focusing on aerosol forcing.",
+            "experiment" : "Aerosol emission set to 1850, nudging UV era5 2010-2019, 2010-2019 transient SSTs and SIC",
+            "experiment_id" : "AP4-CTRL-PI-NudTran",
+            "parent_activity_id": [],
+            "parent_experiment_id": [],
+            "start_year" : 2010,
+            "end_year" : 2019,
+            "tier" : 1,
+            "min_number_yrs_per_sim": 9
+        },
+        "AP4-CTRL-PI-NudClim": {
+            "activity_id" : ["aerocom4", "SATACI"],
+            "description" : "Nudging 2010, with Pre-industrial aerosols (1850) to reduce the weather noise as much as possible.",
+            "experiment" : "Aerosol emission set to 1850, nudging UV era5 2010, 2005-2015 climatological mean SSTs and SIC",
+            "experiment_id" : "AP4-CTRL-PI-NudClim",
+            "parent_activity_id": [],
+            "parent_experiment_id": [],
+            "start_year" : 1,
+            "end_year" : 15,
+            "tier" : 2,
+            "min_number_yrs_per_sim": 9
+        },
+        "AP4-CTRL-PD-NudTran": {
+            "activity_id" : ["aerocom4", "SATACI"],
+            "description" : "Transient nudged, with Present-day aerosol",
+            "experiment" : "Aerosol emission transient, nudging UV era5 2000-2025, 2000-2025 transient SSTs and SIC",
+            "experiment_id" : "AP4-CTRL-PD-NudTran",
+            "parent_activity_id": [],
+            "parent_experiment_id": [],
+            "start_year" : 2000,
+            "end_year" : 2025,
+            "tier" : 1,
+            "min_number_yrs_per_sim": 25
+        },
+        "AP4-CTRL-PD-NudClim": {
+            "activity_id" : ["aerocom4", "SATACI"],
+            "description" : "Nudging 2010, with Present-day aerosols (2010) to reduce the weather noise as much as possible.",
+            "experiment" : "Aerosol emission set to 2010, nudging UV era5 2010, 2005-2015 climatological mean SSTs and SIC",
+            "experiment_id" : "AP4-CTRL-PD-NudClim",
+            "parent_activity_id": [],
+            "parent_experiment_id": [],
+            "start_year" : 1,
+            "end_year" : 15,
+            "tier" : 2,
+            "min_number_yrs_per_sim": 9
+        }
+    }
+}

@@ -1,0 +1,1890 @@
+{
+    "Header": {
+        "Conventions": "CF-1.12",
+        "checksum": "",
+        "cmor_version": "3.15",
+        "generic_levels": "alevel alevhalf",
+        "int_missing_value": "-999",
+        "missing_value": "1e20",
+        "ok_max_mean_abs": "",
+        "ok_min_mean_abs": "",
+        "positive": "",
+        "product": "model-output",
+        "realm": "aerosol",
+        "table_date": "2026-11-19 11:22:16",
+        "table_id": "AEROCOM4_aerosol",
+        "type": "real",
+        "valid_max": "",
+        "valid_min": ""
+    },
+    "axis_entry": {
+        "diameter100nm": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Aerosol Particle Diameter 100 nanometers",
+            "must_have_bounds": "no",
+            "out_name": "diameter",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "aerosol_particle_diameter",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "nm",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "100",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "diameter10nm": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Aerosol Particle Diameter 10 nanometers",
+            "must_have_bounds": "no",
+            "out_name": "diameter",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "aerosol_particle_diameter",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "nm",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "10",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "diameter3nm": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Aerosol Particle Diameter 3 nanometers",
+            "must_have_bounds": "no",
+            "out_name": "diameter",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "aerosol_particle_diameter",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "nm",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "3",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "diameter500nm": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Aerosol Particle Diameter 500 nanometers",
+            "must_have_bounds": "no",
+            "out_name": "diameter",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "aerosol_particle_diameter",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "nm",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "500",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "diameter60nm": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Aerosol Particle Diameter 60 nanometers",
+            "must_have_bounds": "no",
+            "out_name": "diameter",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "aerosol_particle_diameter",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "nm",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "60",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "hur100p05pct": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Relative Humidity 100.05 percent",
+            "must_have_bounds": "no",
+            "out_name": "hur",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "relative_humidity",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "%",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "100.05",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "hur100p08pct": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Relative Humidity 100.08 percent",
+            "must_have_bounds": "no",
+            "out_name": "hur",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "relative_humidity",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "%",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "100.08",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "hur100p12pct": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Relative Humidity 100.12 percent",
+            "must_have_bounds": "no",
+            "out_name": "hur",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "relative_humidity",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "%",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "100.12",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "hur100p3pct": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Relative Humidity 100.3 percent",
+            "must_have_bounds": "no",
+            "out_name": "hur",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "relative_humidity",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "%",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "100.3",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "hur100p45pct": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Relative Humidity 100.45 percent",
+            "must_have_bounds": "no",
+            "out_name": "hur",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "relative_humidity",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "%",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "100.45",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "hur100p6pct": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Relative Humidity 100.6 percent",
+            "must_have_bounds": "no",
+            "out_name": "hur",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "relative_humidity",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "%",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "100.6",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "hur100p75pct": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Relative Humidity 100.75 percent",
+            "must_have_bounds": "no",
+            "out_name": "hur",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "relative_humidity",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "%",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "100.75",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "hur40pct": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Relative Humidity 40 percent",
+            "must_have_bounds": "no",
+            "out_name": "hur",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "relative_humidity",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "%",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "40.0",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "hur85pct": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Relative Humidity 85 percent",
+            "must_have_bounds": "no",
+            "out_name": "hur",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "relative_humidity",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "%",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "85.0",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "lambda440nm": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Radiation Wavelength 440 nanometers",
+            "must_have_bounds": "no",
+            "out_name": "wavelength",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "radiation_wavelength",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "nm",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "440.0",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        },
+        "lambda870nm": {
+            "axis": "",
+            "bounds_values": "",
+            "climatology": "",
+            "formula": "",
+            "generic_level_name": "",
+            "long_name": "Radiation Wavelength 870 nanometers",
+            "must_have_bounds": "no",
+            "out_name": "wavelength",
+            "positive": "",
+            "requested": "",
+            "requested_bounds": "",
+            "standard_name": "radiation_wavelength",
+            "stored_direction": "",
+            "tolerance": "",
+            "type": "double",
+            "units": "nm",
+            "valid_max": "",
+            "valid_min": "",
+            "value": "870.0",
+            "z_bounds_factors": "",
+            "z_factors": ""
+        }
+    },
+    "variable_entry": {
+        "abs440aer_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "lambda440nm",
+                "time"
+            ],
+            "long_name": "abs440aer at 440nm",
+            "modeling_realm": "aerosol",
+            "out_name": "abs440aer",
+            "positive": "",
+            "standard_name": "atmosphere_absorption_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
+        "abs550dryaer_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "lambda550nm",
+                "time"
+            ],
+            "long_name": "abs550dryaer",
+            "modeling_realm": "aerosol",
+            "out_name": "abs550dryaer",
+            "positive": "",
+            "standard_name": "atmosphere_absorption_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
+        "abs870aer_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "lambda870nm",
+                "time"
+            ],
+            "long_name": "abs870aer at 870nm",
+            "modeling_realm": "aerosol",
+            "out_name": "abs870aer",
+            "positive": "",
+            "standard_name": "atmosphere_absorption_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
+        "ac550aer_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "ac550aer",
+            "modeling_realm": "aerosol",
+            "out_name": "ac550aer",
+            "positive": "",
+            "standard_name": "volume_absorption_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ac550bc_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "ac550bc",
+            "modeling_realm": "aerosol",
+            "out_name": "ac550bc",
+            "positive": "",
+            "standard_name": "volume_absorption_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ac550dryaer_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Betsy? Nick?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "ac550dryaer",
+            "modeling_realm": "aerosol",
+            "out_name": "ac550dryaer",
+            "positive": "",
+            "standard_name": "volume_absorption_coefficient_of_radiative_flux_in_air_due_to_dry_aerosol_particles",
+            "units": "m-1"
+        },
+        "ac550rh40aer_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Betsy ?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "hur40pct",
+                "time"
+            ],
+            "long_name": "ac550rh40aer",
+            "modeling_realm": "aerosol",
+            "out_name": "ac550rh40aer",
+            "positive": "",
+            "standard_name": "volume_absorption_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ac550rh85aer_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Betsy ?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "hur85pct",
+                "time"
+            ],
+            "long_name": "ac550rh85aer",
+            "modeling_realm": "aerosol",
+            "out_name": "ac550rh85aer",
+            "positive": "",
+            "standard_name": "volume_absorption_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "aernuclrate_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic: particle nucleation rate",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "aernuclrate",
+            "modeling_realm": "aerosol",
+            "out_name": "aernuclrate",
+            "positive": "",
+            "standard_name": "atmosphere_number_content_of_aerosol_particles",
+            "units": "m-3 s-1"
+        },
+        "aoa_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "aoa",
+            "modeling_realm": "aerosol",
+            "out_name": "aoa",
+            "positive": "",
+            "standard_name": "tracer_lifetime",
+            "units": "yr"
+        },
+        "ccn005_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Sara - do we need these?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "hur100p05pct",
+                "time"
+            ],
+            "long_name": "ccn005",
+            "modeling_realm": "aerosol",
+            "out_name": "ccn005",
+            "positive": "",
+            "standard_name": "number_concentration_of_cloud_condensation_nuclei_assuming_reference_relative_humidity",
+            "units": "m-3"
+        },
+        "ccn008_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Sara - do we need these?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "hur100p08pct",
+                "time"
+            ],
+            "long_name": "ccn008",
+            "modeling_realm": "aerosol",
+            "out_name": "ccn008",
+            "positive": "",
+            "standard_name": "number_concentration_of_cloud_condensation_nuclei_assuming_reference_relative_humidity",
+            "units": "m-3"
+        },
+        "ccn012_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Sara - do we need these?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "hur100p12pct",
+                "time"
+            ],
+            "long_name": "ccn012",
+            "modeling_realm": "aerosol",
+            "out_name": "ccn012",
+            "positive": "",
+            "standard_name": "number_concentration_of_cloud_condensation_nuclei_assuming_reference_relative_humidity",
+            "units": "m-3"
+        },
+        "ccn03_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Sara - do we need these?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "hur100p3pct",
+                "time"
+            ],
+            "long_name": "ccn03",
+            "modeling_realm": "aerosol",
+            "out_name": "ccn03",
+            "positive": "",
+            "standard_name": "number_concentration_of_cloud_condensation_nuclei_assuming_reference_relative_humidity",
+            "units": "m-3"
+        },
+        "ccn045_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Sara - do we need these?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "hur100p45pct",
+                "time"
+            ],
+            "long_name": "ccn045",
+            "modeling_realm": "aerosol",
+            "out_name": "ccn045",
+            "positive": "",
+            "standard_name": "number_concentration_of_cloud_condensation_nuclei_assuming_reference_relative_humidity",
+            "units": "m-3"
+        },
+        "ccn06_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Sara - do we need these?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "hur100p6pct",
+                "time"
+            ],
+            "long_name": "ccn06",
+            "modeling_realm": "aerosol",
+            "out_name": "ccn06",
+            "positive": "",
+            "standard_name": "number_concentration_of_cloud_condensation_nuclei_assuming_reference_relative_humidity",
+            "units": "m-3"
+        },
+        "ccn075_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Sara - do we need these?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "hur100p75pct",
+                "time"
+            ],
+            "long_name": "ccn075",
+            "modeling_realm": "aerosol",
+            "out_name": "ccn075",
+            "positive": "",
+            "standard_name": "number_concentration_of_cloud_condensation_nuclei_assuming_reference_relative_humidity",
+            "units": "m-3"
+        },
+        "chepmsa_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "chepmsa",
+            "modeling_realm": "aerosol",
+            "out_name": "chepmsa",
+            "positive": "",
+            "standard_name": "tendency_of_atmosphere_mass_content_of_methanesulfonic_acid_dry_aerosol_particles_due_to_net_chemical_production",
+            "units": "kg m-2 s-1"
+        },
+        "co_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "CO Volume Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "co",
+            "positive": "",
+            "standard_name": "mole_fraction_of_carbon_monoxide_in_air",
+            "units": "mol mol-1"
+        },
+        "conccn100_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic: Sara?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "diameter100nm",
+                "time1"
+            ],
+            "long_name": "conccn100",
+            "modeling_realm": "aerosol",
+            "out_name": "conccn100",
+            "positive": "",
+            "standard_name": "number_concentration_of_ambient_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccn10_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic: Sara?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "diameter10nm",
+                "time1"
+            ],
+            "long_name": "conccn10",
+            "modeling_realm": "aerosol",
+            "out_name": "conccn10",
+            "positive": "",
+            "standard_name": "number_concentration_of_ambient_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccn3_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic: Sara?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "diameter3nm",
+                "time1"
+            ],
+            "long_name": "conccn3",
+            "modeling_realm": "aerosol",
+            "out_name": "conccn3",
+            "positive": "",
+            "standard_name": "number_concentration_of_ambient_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccn500_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic: Sara?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "diameter500nm",
+                "time1"
+            ],
+            "long_name": "conccn500",
+            "modeling_realm": "aerosol",
+            "out_name": "conccn500",
+            "positive": "",
+            "standard_name": "number_concentration_of_ambient_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccn60_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic: Sara?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "diameter60nm",
+                "time1"
+            ],
+            "long_name": "conccn60",
+            "modeling_realm": "aerosol",
+            "out_name": "conccn60",
+            "positive": "",
+            "standard_name": "number_concentration_of_ambient_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode01_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 01",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode01",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode02_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 02",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode02",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode04_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 04",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode04",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode05_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 05",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode05",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode06_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 06",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode06",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode07_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 07",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode07",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode08_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 08",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode08",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode09_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 09",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode09",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode10_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 10",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode10",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode12_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 12",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode12",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode13_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 13",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode13",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "conccnmode14_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 14",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "conccn<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "conccnmode14",
+            "positive": "",
+            "standard_name": "number_concentration_of_aerosol_particles_in_air",
+            "units": "m-3"
+        },
+        "ec550bc_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "ec550bc",
+            "modeling_realm": "aerosol",
+            "out_name": "ec550bc",
+            "positive": "",
+            "standard_name": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ec550dryaer_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "ec550dryaer",
+            "modeling_realm": "aerosol",
+            "out_name": "ec550dryaer",
+            "positive": "",
+            "standard_name": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ec550dust_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "ec550dust",
+            "modeling_realm": "aerosol",
+            "out_name": "ec550dust",
+            "positive": "",
+            "standard_name": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ec550no3_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "ec550no3",
+            "modeling_realm": "aerosol",
+            "out_name": "ec550no3",
+            "positive": "",
+            "standard_name": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ec550oa_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "ec550oa",
+            "modeling_realm": "aerosol",
+            "out_name": "ec550oa",
+            "positive": "",
+            "standard_name": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ec550rh40aer_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Betsy?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "hur40pct",
+                "time"
+            ],
+            "long_name": "ec550rh40aer",
+            "modeling_realm": "aerosol",
+            "out_name": "ec550rh40aer",
+            "positive": "",
+            "standard_name": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ec550rh85aer_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Betsy?",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "hur85pct",
+                "time"
+            ],
+            "long_name": "ec550rh85aer",
+            "modeling_realm": "aerosol",
+            "out_name": "ec550rh85aer",
+            "positive": "",
+            "standard_name": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ec550so4_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "ec550so4",
+            "modeling_realm": "aerosol",
+            "out_name": "ec550so4",
+            "positive": "",
+            "standard_name": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "ec550ss_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "ec550ss",
+            "modeling_realm": "aerosol",
+            "out_name": "ec550ss",
+            "positive": "",
+            "standard_name": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
+            "units": "m-1"
+        },
+        "loaddms_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "loaddms",
+            "modeling_realm": "aerosol",
+            "out_name": "loaddms",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_dimethyl_sulfide",
+            "units": "kg m-2"
+        },
+        "loadhno3_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "loadhno3",
+            "modeling_realm": "aerosol",
+            "out_name": "loadhno3",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_nitric_acid",
+            "units": "kg m-2"
+        },
+        "loadlt10du_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "loadlt10du",
+            "modeling_realm": "aerosol",
+            "out_name": "loadlt10du",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_dust_dry_aerosol_particles",
+            "units": "kg m-2"
+        },
+        "loadlt1du_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "loadlt1du",
+            "modeling_realm": "aerosol",
+            "out_name": "loadlt1du",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_dust_dry_aerosol_particles",
+            "units": "kg m-2"
+        },
+        "loadlt1ss_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "loadlt1ss",
+            "modeling_realm": "aerosol",
+            "out_name": "loadlt1ss",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_seasalt_dry_aerosol_particles",
+            "units": "kg m-2"
+        },
+        "loadlt25du_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "loadlt25du",
+            "modeling_realm": "aerosol",
+            "out_name": "loadlt25du",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_dust_dry_aerosol_particles",
+            "units": "kg m-2"
+        },
+        "loadlt25ss_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "loadlt25ss",
+            "modeling_realm": "aerosol",
+            "out_name": "loadlt25ss",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_seasalt_dry_aerosol_particles",
+            "units": "kg m-2"
+        },
+        "loadmsa_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "loadmsa",
+            "modeling_realm": "aerosol",
+            "out_name": "loadmsa",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_sulfur_dioxide",
+            "units": "kg m-2"
+        },
+        "loadnh3_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "loadnh3",
+            "modeling_realm": "aerosol",
+            "out_name": "loadnh3",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_ammonia",
+            "units": "kg m-2"
+        },
+        "loadso2_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "loadso2",
+            "modeling_realm": "aerosol",
+            "out_name": "loadso2",
+            "positive": "",
+            "standard_name": "atmosphere_mass_content_of_sulfur_dioxide",
+            "units": "kg m-2"
+        },
+        "mmraerh2o_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Aerosol Water Mass Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "mmraerh2o",
+            "positive": "",
+            "standard_name": "mass_fraction_of_water_in_ambient_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrbc_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Elemental Carbon Mass Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "mmrbc",
+            "positive": "",
+            "standard_name": "mass_fraction_of_elemental_carbon_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrco50_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic: Fixed surface layer mixing ratio over 30\u00b0-50\u00b0N (100ppbv), uniform fixed 50-day exponential decay.; Artificial carbon monoxide tracer with a fixed 50-day lifetime",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmrco50",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrco50",
+            "positive": "",
+            "standard_name": "mole_fraction_of_carbon_monoxide_in_air",
+            "units": "mole mole-1"
+        },
+        "mmrdust_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Dust Aerosol Mass Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "mmrdust",
+            "positive": "",
+            "standard_name": "mass_fraction_of_dust_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode01_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 01",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode01",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode02_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 02",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode02",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode04_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 04",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode04",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode05_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 05",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode05",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode06_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 06",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode06",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode07_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 07",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode07",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode08_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 08",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode08",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode09_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 09",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode09",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode10_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 10",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode10",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode12_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 12",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode12",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode13_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 13",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode13",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrmode14_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; OsloAero mode 14",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mmr<mode>",
+            "modeling_realm": "aerosol",
+            "out_name": "mmrmode14",
+            "positive": "",
+            "standard_name": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrnh4_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "NH4 Mass Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "mmrnh4",
+            "positive": "",
+            "standard_name": "mass_fraction_of_ammonium_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrno3_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "NO3 Aerosol Mass Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "mmrno3",
+            "positive": "",
+            "standard_name": "mass_fraction_of_nitrate_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmroa_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Total Organic Aerosol Mass Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "mmroa",
+            "positive": "",
+            "standard_name": "mass_fraction_of_particulate_organic_matter_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrso4_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Aerosol Sulfate Mass Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "mmrso4",
+            "positive": "",
+            "standard_name": "mass_fraction_of_sulfate_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrsoa_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Secondary Organic Aerosol Mass Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "mmrsoa",
+            "positive": "",
+            "standard_name": "mass_fraction_of_secondary_particulate_organic_matter_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "mmrss_tpt-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: mean time: point",
+            "comment": "",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time1"
+            ],
+            "long_name": "Sea-Salt Aerosol Mass Mixing Ratio",
+            "modeling_realm": "aerosol atmosChem",
+            "out_name": "mmrss",
+            "positive": "",
+            "standard_name": "mass_fraction_of_sea_salt_dry_aerosol_particles_in_air",
+            "units": "kg kg-1"
+        },
+        "od440aer_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "lambda440nm",
+                "time"
+            ],
+            "long_name": "od440aer at 440nm",
+            "modeling_realm": "aerosol",
+            "out_name": "od440aer",
+            "positive": "",
+            "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
+        "od550dryaer_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "lambda550nm",
+                "time"
+            ],
+            "long_name": "od550dryaer",
+            "modeling_realm": "aerosol",
+            "out_name": "od550dryaer",
+            "positive": "",
+            "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
+        "od870aer_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "lambda870nm",
+                "time"
+            ],
+            "long_name": "od870aer at 870nm",
+            "modeling_realm": "aerosol",
+            "out_name": "od870aer",
+            "positive": "",
+            "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol_particles",
+            "units": "1"
+        },
+        "sconcbc_tavg-h2m-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; Near-surface bc concentration",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "height2m",
+                "time"
+            ],
+            "long_name": "sconcdust",
+            "modeling_realm": "aerosol",
+            "out_name": "sconcbc",
+            "positive": "",
+            "standard_name": "mass_concentration_of_black_carbon_dry_aerosol_in_air",
+            "units": "kg m-3"
+        },
+        "sconcdust_tavg-h2m-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; Near-surface dust concentration",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "height2m",
+                "time"
+            ],
+            "long_name": "sconcdust",
+            "modeling_realm": "aerosol",
+            "out_name": "sconcdust",
+            "positive": "",
+            "standard_name": "mass_concentration_of_dust_dry_aerosol_particles_in_air",
+            "units": "kg m-3"
+        },
+        "sconcnh4_tavg-h2m-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; Near-surface nh4 concentration",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "height2m",
+                "time"
+            ],
+            "long_name": "sconcdust",
+            "modeling_realm": "aerosol",
+            "out_name": "sconcnh4",
+            "positive": "",
+            "standard_name": "mass_concentration_of_ammonium_dry_aerosol_particles_in_air",
+            "units": "kg m-3"
+        },
+        "sconcno3_tavg-h2m-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; Near-surface no3 concentration",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "height2m",
+                "time"
+            ],
+            "long_name": "sconcdust",
+            "modeling_realm": "aerosol",
+            "out_name": "sconcno3",
+            "positive": "",
+            "standard_name": "mass_concentration_of_nitrate_dry_aerosol_particles_in_air",
+            "units": "kg m-3"
+        },
+        "sconcoa_tavg-h2m-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; Near-surface oa concentration",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "height2m",
+                "time"
+            ],
+            "long_name": "sconcdust",
+            "modeling_realm": "aerosol",
+            "out_name": "sconcoa",
+            "positive": "",
+            "standard_name": "mass_concentration_of_particulate_organic_matter_dry_aerosol_particles_in_air",
+            "units": "kg m-3"
+        },
+        "sconcso4_tavg-h2m-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; Near-surface so4 concentration",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "height2m",
+                "time"
+            ],
+            "long_name": "sconcdust",
+            "modeling_realm": "aerosol",
+            "out_name": "sconcso4",
+            "positive": "",
+            "standard_name": "mass_concentration_of_sulfate_aerosol_in_air",
+            "units": "kg m-3"
+        },
+        "sconcsoa_tavg-h2m-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; Near-surface soa concentration",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "height2m",
+                "time"
+            ],
+            "long_name": "sconcdust",
+            "modeling_realm": "aerosol",
+            "out_name": "sconcsoa",
+            "positive": "",
+            "standard_name": "mass_concentration_of_secondary_particulate_organic_matter_dry_aerosol_particles_in_air",
+            "units": "kg m-3"
+        },
+        "sconcss_tavg-h2m-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic; Near-surface ss concentration",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "height2m",
+                "time"
+            ],
+            "long_name": "sconcdust",
+            "modeling_realm": "aerosol",
+            "out_name": "sconcss",
+            "positive": "",
+            "standard_name": "mass_concentration_of_seasalt_dry_aerosol_particles_in_air",
+            "units": "kg m-3"
+        }
+    }
+}

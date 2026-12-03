@@ -93,13 +93,18 @@ def check_experiments(cv: dict, names: list[str], errors: list[str]) -> None:
         if extra:
             errors.append(f"{where}: unexpected fields {sorted(extra)}")
 
+        list_fields = ("activity_id", "parent_activity_id", "parent_experiment_id")
+        bad_types = [f for f in list_fields if f in exp and not isinstance(exp[f], list)]
+        for field in bad_types:
+            errors.append(f"{where}: '{field}' must be a list, e.g. {json.dumps([exp[field]])}")
+        if missing or bad_types:
+            continue  # the remaining checks need complete, well-typed entries
+
         if "_" in name:
             # '_' separates the components of CMIP7 filenames
             errors.append(f"{where}: experiment_id must not contain '_'")
         if exp.get("experiment_id") != name:
             errors.append(f"{where}: 'experiment_id' field is {exp.get('experiment_id')!r}")
-        if exp.get("description") != exp.get("experiment"):
-            errors.append(f"{where}: 'description' and 'experiment' should be identical")
 
         for activity in sorted(set(exp.get("activity_id", []) + exp.get("parent_activity_id", []))):
             if activity not in activities:

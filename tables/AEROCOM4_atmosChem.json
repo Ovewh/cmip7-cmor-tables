@@ -1,0 +1,73 @@
+{
+    "Header": {
+        "Conventions": "CF-1.12",
+        "checksum": "",
+        "cmor_version": "3.15",
+        "generic_levels": "alevel alevhalf",
+        "int_missing_value": "-999",
+        "missing_value": "1e20",
+        "ok_max_mean_abs": "",
+        "ok_min_mean_abs": "",
+        "positive": "",
+        "product": "model-output",
+        "realm": "atmosChem",
+        "table_date": "2026-11-19 11:22:16",
+        "table_id": "AEROCOM4_atmosChem",
+        "type": "real",
+        "valid_max": "",
+        "valid_min": ""
+    },
+    "axis_entry": {},
+    "variable_entry": {
+        "emimtp_tavg-u-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "time"
+            ],
+            "long_name": "emimtp",
+            "modeling_realm": "atmosChem",
+            "out_name": "emimtp",
+            "positive": "",
+            "standard_name": "tendency_of_atmosphere_mass_content_of_monoterpenes_due_to_emission",
+            "units": "kg m-2 s-1"
+        },
+        "mtp_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "mtp",
+            "modeling_realm": "atmosChem",
+            "out_name": "mtp",
+            "positive": "",
+            "standard_name": "mole_fraction_of_biogenic_nmvoc_expressed_as_carbon_in_air",
+            "units": "mole mole-1"
+        },
+        "nh3_tavg-al-hxy-u": {
+            "cell_measures": "area: areacella",
+            "cell_methods": "area: time: mean",
+            "comment": "AeroCom Phase 4 diagnostic",
+            "dimensions": [
+                "longitude",
+                "latitude",
+                "alevel",
+                "time"
+            ],
+            "long_name": "nh3",
+            "modeling_realm": "atmosChem",
+            "out_name": "nh3",
+            "positive": "",
+            "standard_name": "mole_fraction_of_ammonia_in_air",
+            "units": "mole mole-1"
+        }
+    }
+}
