@@ -30,7 +30,7 @@
             "positive": "",
             "requested": "",
             "requested_bounds": "",
-            "standard_name": "aerosol_particle_diameter",
+            "standard_name": "ambient_aerosol_particle_diameter",
             "stored_direction": "",
             "tolerance": "",
             "type": "double",
@@ -53,7 +53,7 @@
             "positive": "",
             "requested": "",
             "requested_bounds": "",
-            "standard_name": "aerosol_particle_diameter",
+            "standard_name": "ambient_aerosol_particle_diameter",
             "stored_direction": "",
             "tolerance": "",
             "type": "double",
@@ -76,7 +76,7 @@
             "positive": "",
             "requested": "",
             "requested_bounds": "",
-            "standard_name": "aerosol_particle_diameter",
+            "standard_name": "ambient_aerosol_particle_diameter",
             "stored_direction": "",
             "tolerance": "",
             "type": "double",
@@ -99,7 +99,7 @@
             "positive": "",
             "requested": "",
             "requested_bounds": "",
-            "standard_name": "aerosol_particle_diameter",
+            "standard_name": "ambient_aerosol_particle_diameter",
             "stored_direction": "",
             "tolerance": "",
             "type": "double",
@@ -122,7 +122,7 @@
             "positive": "",
             "requested": "",
             "requested_bounds": "",
-            "standard_name": "aerosol_particle_diameter",
+            "standard_name": "ambient_aerosol_particle_diameter",
             "stored_direction": "",
             "tolerance": "",
             "type": "double",
@@ -395,10 +395,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "lambda440nm",
-                "time"
+                "time",
+                "lambda440nm"
             ],
-            "long_name": "abs440aer at 440nm",
+            "long_name": "Ambient Aerosol Absorption Optical Thickness at 440nm",
             "modeling_realm": "aerosol",
             "out_name": "abs440aer",
             "positive": "",
@@ -412,10 +412,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "lambda550nm",
-                "time"
+                "time",
+                "lambda550nm"
             ],
-            "long_name": "abs550dryaer",
+            "long_name": "Dry Aerosol Absorption Optical Thickness at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "abs550dryaer",
             "positive": "",
@@ -429,10 +429,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "lambda870nm",
-                "time"
+                "time",
+                "lambda870nm"
             ],
-            "long_name": "abs870aer at 870nm",
+            "long_name": "Ambient Aerosol Absorption Optical Thickness at 870nm",
             "modeling_realm": "aerosol",
             "out_name": "abs870aer",
             "positive": "",
@@ -449,7 +449,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "ac550aer",
+            "long_name": "Aerosol Absorption Coefficient at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "ac550aer",
             "positive": "",
@@ -466,7 +466,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "ac550bc",
+            "long_name": "Black Carbon Aerosol Absorption Coefficient at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "ac550bc",
             "positive": "",
@@ -483,7 +483,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "ac550dryaer",
+            "long_name": "Dry Aerosol Absorption Coefficient at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "ac550dryaer",
             "positive": "",
@@ -497,10 +497,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "hur40pct",
-                "time"
+                "time",
+                "hur40pct"
             ],
-            "long_name": "ac550rh40aer",
+            "long_name": "Aerosol Absorption Coefficient at 550nm and 40 percent Relative Humidity",
             "modeling_realm": "aerosol",
             "out_name": "ac550rh40aer",
             "positive": "",
@@ -514,10 +514,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "hur85pct",
-                "time"
+                "time",
+                "hur85pct"
             ],
-            "long_name": "ac550rh85aer",
+            "long_name": "Aerosol Absorption Coefficient at 550nm and 85 percent Relative Humidity",
             "modeling_realm": "aerosol",
             "out_name": "ac550rh85aer",
             "positive": "",
@@ -534,11 +534,11 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "aernuclrate",
+            "long_name": "Aerosol Particle Nucleation Rate",
             "modeling_realm": "aerosol",
             "out_name": "aernuclrate",
             "positive": "",
-            "standard_name": "atmosphere_number_content_of_aerosol_particles",
+            "standard_name": "number_concentration_of_nucleation_mode_ambient_aerosol_particles_in_air",
             "units": "m-3 s-1"
         },
         "aoa_tavg-al-hxy-u": {
@@ -551,7 +551,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "aoa",
+            "long_name": "Age of Air",
             "modeling_realm": "aerosol",
             "out_name": "aoa",
             "positive": "",
@@ -566,10 +566,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "hur100p05pct",
-                "time"
+                "time",
+                "hur100p05pct"
             ],
-            "long_name": "ccn005",
+            "long_name": "CCN concentration at 0.05 percent supersaturation",
             "modeling_realm": "aerosol",
             "out_name": "ccn005",
             "positive": "",
@@ -584,10 +584,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "hur100p08pct",
-                "time"
+                "time",
+                "hur100p08pct"
             ],
-            "long_name": "ccn008",
+            "long_name": "CCN concentration at 0.08 percent supersaturation",
             "modeling_realm": "aerosol",
             "out_name": "ccn008",
             "positive": "",
@@ -602,10 +602,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "hur100p12pct",
-                "time"
+                "time",
+                "hur100p12pct"
             ],
-            "long_name": "ccn012",
+            "long_name": "CCN concentration at 0.12 percent supersaturation",
             "modeling_realm": "aerosol",
             "out_name": "ccn012",
             "positive": "",
@@ -620,10 +620,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "hur100p3pct",
-                "time"
+                "time",
+                "hur100p3pct"
             ],
-            "long_name": "ccn03",
+            "long_name": "CCN concentration at 0.3 percent supersaturation",
             "modeling_realm": "aerosol",
             "out_name": "ccn03",
             "positive": "",
@@ -638,10 +638,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "hur100p45pct",
-                "time"
+                "time",
+                "hur100p45pct"
             ],
-            "long_name": "ccn045",
+            "long_name": "CCN concentration at 0.45 percent supersaturation",
             "modeling_realm": "aerosol",
             "out_name": "ccn045",
             "positive": "",
@@ -656,10 +656,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "hur100p6pct",
-                "time"
+                "time",
+                "hur100p6pct"
             ],
-            "long_name": "ccn06",
+            "long_name": "CCN concentration at 0.6 percent supersaturation",
             "modeling_realm": "aerosol",
             "out_name": "ccn06",
             "positive": "",
@@ -674,10 +674,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "hur100p75pct",
-                "time"
+                "time",
+                "hur100p75pct"
             ],
-            "long_name": "ccn075",
+            "long_name": "CCN concentration at 0.75 percent supersaturation",
             "modeling_realm": "aerosol",
             "out_name": "ccn075",
             "positive": "",
@@ -694,7 +694,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "chepmsa",
+            "long_name": "Net Chemical Production of Methanesulfonic Acid Aerosol",
             "modeling_realm": "aerosol",
             "out_name": "chepmsa",
             "positive": "",
@@ -711,7 +711,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "CO Volume Mixing Ratio",
+            "long_name": "Instantaneous Mole Fraction of Carbon Monoxide",
             "modeling_realm": "aerosol atmosChem",
             "out_name": "co",
             "positive": "",
@@ -726,10 +726,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "diameter100nm",
-                "time1"
+                "time1",
+                "diameter100nm"
             ],
-            "long_name": "conccn100",
+            "long_name": "Aerosol Number Concentration above 100nm Diameter",
             "modeling_realm": "aerosol",
             "out_name": "conccn100",
             "positive": "",
@@ -744,10 +744,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "diameter10nm",
-                "time1"
+                "time1",
+                "diameter10nm"
             ],
-            "long_name": "conccn10",
+            "long_name": "Aerosol Number Concentration above 10nm Diameter",
             "modeling_realm": "aerosol",
             "out_name": "conccn10",
             "positive": "",
@@ -762,10 +762,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "diameter3nm",
-                "time1"
+                "time1",
+                "diameter3nm"
             ],
-            "long_name": "conccn3",
+            "long_name": "Aerosol Number Concentration above 3nm Diameter",
             "modeling_realm": "aerosol",
             "out_name": "conccn3",
             "positive": "",
@@ -780,10 +780,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "diameter500nm",
-                "time1"
+                "time1",
+                "diameter500nm"
             ],
-            "long_name": "conccn500",
+            "long_name": "Aerosol Number Concentration above 500nm Diameter",
             "modeling_realm": "aerosol",
             "out_name": "conccn500",
             "positive": "",
@@ -798,10 +798,10 @@
                 "longitude",
                 "latitude",
                 "alevel",
-                "diameter60nm",
-                "time1"
+                "time1",
+                "diameter60nm"
             ],
-            "long_name": "conccn60",
+            "long_name": "Aerosol Number Concentration above 60nm Diameter",
             "modeling_realm": "aerosol",
             "out_name": "conccn60",
             "positive": "",
@@ -818,7 +818,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 01",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode01",
             "positive": "",
@@ -835,7 +835,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 02",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode02",
             "positive": "",
@@ -852,7 +852,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 04",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode04",
             "positive": "",
@@ -869,7 +869,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 05",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode05",
             "positive": "",
@@ -886,7 +886,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 06",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode06",
             "positive": "",
@@ -903,7 +903,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 07",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode07",
             "positive": "",
@@ -920,7 +920,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 08",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode08",
             "positive": "",
@@ -937,7 +937,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 09",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode09",
             "positive": "",
@@ -954,7 +954,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 10",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode10",
             "positive": "",
@@ -971,7 +971,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 12",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode12",
             "positive": "",
@@ -988,7 +988,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 13",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode13",
             "positive": "",
@@ -1005,7 +1005,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "conccn<mode>",
+            "long_name": "Aerosol Number Concentration in Mode 14",
             "modeling_realm": "aerosol",
             "out_name": "conccnmode14",
             "positive": "",
@@ -1022,7 +1022,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "ec550bc",
+            "long_name": "Black Carbon Aerosol Extinction Coefficient at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "ec550bc",
             "positive": "",
@@ -1039,7 +1039,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "ec550dryaer",
+            "long_name": "Dry Aerosol Extinction Coefficient at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "ec550dryaer",
             "positive": "",
@@ -1056,7 +1056,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "ec550dust",
+            "long_name": "Dust Aerosol Extinction Coefficient at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "ec550dust",
             "positive": "",
@@ -1073,7 +1073,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "ec550no3",
+            "long_name": "Nitrate Aerosol Extinction Coefficient at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "ec550no3",
             "positive": "",
@@ -1090,7 +1090,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "ec550oa",
+            "long_name": "Organic Aerosol Extinction Coefficient at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "ec550oa",
             "positive": "",
@@ -1104,10 +1104,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "hur40pct",
-                "time"
+                "time",
+                "hur40pct"
             ],
-            "long_name": "ec550rh40aer",
+            "long_name": "Aerosol Extinction Coefficient at 550nm and 40 percent Relative Humidity",
             "modeling_realm": "aerosol",
             "out_name": "ec550rh40aer",
             "positive": "",
@@ -1121,10 +1121,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "hur85pct",
-                "time"
+                "time",
+                "hur85pct"
             ],
-            "long_name": "ec550rh85aer",
+            "long_name": "Aerosol Extinction Coefficient at 550nm and 85 percent Relative Humidity",
             "modeling_realm": "aerosol",
             "out_name": "ec550rh85aer",
             "positive": "",
@@ -1141,7 +1141,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "ec550so4",
+            "long_name": "Sulfate Aerosol Extinction Coefficient at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "ec550so4",
             "positive": "",
@@ -1158,7 +1158,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "ec550ss",
+            "long_name": "Sea Salt Aerosol Extinction Coefficient at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "ec550ss",
             "positive": "",
@@ -1174,7 +1174,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "loaddms",
+            "long_name": "Load of Dimethyl Sulfide",
             "modeling_realm": "aerosol",
             "out_name": "loaddms",
             "positive": "",
@@ -1190,7 +1190,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "loadhno3",
+            "long_name": "Load of Nitric Acid",
             "modeling_realm": "aerosol",
             "out_name": "loadhno3",
             "positive": "",
@@ -1206,7 +1206,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "loadlt10du",
+            "long_name": "Load of Dust Aerosol below 10um Diameter",
             "modeling_realm": "aerosol",
             "out_name": "loadlt10du",
             "positive": "",
@@ -1222,7 +1222,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "loadlt1du",
+            "long_name": "Load of Dust Aerosol below 1um Diameter",
             "modeling_realm": "aerosol",
             "out_name": "loadlt1du",
             "positive": "",
@@ -1238,7 +1238,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "loadlt1ss",
+            "long_name": "Load of Sea Salt Aerosol below 1um Diameter",
             "modeling_realm": "aerosol",
             "out_name": "loadlt1ss",
             "positive": "",
@@ -1254,7 +1254,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "loadlt25du",
+            "long_name": "Load of Dust Aerosol below 2.5um Diameter",
             "modeling_realm": "aerosol",
             "out_name": "loadlt25du",
             "positive": "",
@@ -1270,7 +1270,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "loadlt25ss",
+            "long_name": "Load of Sea Salt Aerosol below 2.5um Diameter",
             "modeling_realm": "aerosol",
             "out_name": "loadlt25ss",
             "positive": "",
@@ -1286,11 +1286,11 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "loadmsa",
+            "long_name": "Load of Methanesulfonic Acid Aerosol",
             "modeling_realm": "aerosol",
             "out_name": "loadmsa",
             "positive": "",
-            "standard_name": "atmosphere_mass_content_of_sulfur_dioxide",
+            "standard_name": "atmosphere_mass_content_of_sulfate_dry_aerosol_particles",
             "units": "kg m-2"
         },
         "loadnh3_tavg-u-hxy-u": {
@@ -1302,7 +1302,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "loadnh3",
+            "long_name": "Load of Ammonia",
             "modeling_realm": "aerosol",
             "out_name": "loadnh3",
             "positive": "",
@@ -1318,7 +1318,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "loadso2",
+            "long_name": "Load of Sulfur Dioxide",
             "modeling_realm": "aerosol",
             "out_name": "loadso2",
             "positive": "",
@@ -1335,7 +1335,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "Aerosol Water Mass Mixing Ratio",
+            "long_name": "Instantaneous Aerosol Water Mass Mixing Ratio",
             "modeling_realm": "aerosol atmosChem",
             "out_name": "mmraerh2o",
             "positive": "",
@@ -1352,7 +1352,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "Elemental Carbon Mass Mixing Ratio",
+            "long_name": "Instantaneous Elemental Carbon Mass Mixing Ratio",
             "modeling_realm": "aerosol atmosChem",
             "out_name": "mmrbc",
             "positive": "",
@@ -1369,12 +1369,12 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmrco50",
+            "long_name": "Mole Fraction of CO with Fixed 50-Day Lifetime",
             "modeling_realm": "aerosol",
             "out_name": "mmrco50",
             "positive": "",
             "standard_name": "mole_fraction_of_carbon_monoxide_in_air",
-            "units": "mole mole-1"
+            "units": "mol mol-1"
         },
         "mmrdust_tpt-al-hxy-u": {
             "cell_measures": "area: areacella",
@@ -1386,7 +1386,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "Dust Aerosol Mass Mixing Ratio",
+            "long_name": "Instantaneous Dust Mass Mixing Ratio",
             "modeling_realm": "aerosol atmosChem",
             "out_name": "mmrdust",
             "positive": "",
@@ -1403,7 +1403,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 01",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode01",
             "positive": "",
@@ -1420,7 +1420,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 02",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode02",
             "positive": "",
@@ -1437,7 +1437,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 04",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode04",
             "positive": "",
@@ -1454,7 +1454,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 05",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode05",
             "positive": "",
@@ -1471,7 +1471,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 06",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode06",
             "positive": "",
@@ -1488,7 +1488,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 07",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode07",
             "positive": "",
@@ -1505,7 +1505,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 08",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode08",
             "positive": "",
@@ -1522,7 +1522,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 09",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode09",
             "positive": "",
@@ -1539,7 +1539,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 10",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode10",
             "positive": "",
@@ -1556,7 +1556,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 12",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode12",
             "positive": "",
@@ -1573,7 +1573,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 13",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode13",
             "positive": "",
@@ -1590,7 +1590,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mmr<mode>",
+            "long_name": "Aerosol Mass Mixing Ratio in Mode 14",
             "modeling_realm": "aerosol",
             "out_name": "mmrmode14",
             "positive": "",
@@ -1607,7 +1607,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "NH4 Mass Mixing Ratio",
+            "long_name": "Instantaneous Ammonium Mass Mixing Ratio",
             "modeling_realm": "aerosol atmosChem",
             "out_name": "mmrnh4",
             "positive": "",
@@ -1624,7 +1624,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "NO3 Aerosol Mass Mixing Ratio",
+            "long_name": "Instantaneous Nitrate Mass Mixing Ratio",
             "modeling_realm": "aerosol atmosChem",
             "out_name": "mmrno3",
             "positive": "",
@@ -1641,7 +1641,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "Total Organic Aerosol Mass Mixing Ratio",
+            "long_name": "Instantaneous Particulate Organic Matter Mass Mixing Ratio",
             "modeling_realm": "aerosol atmosChem",
             "out_name": "mmroa",
             "positive": "",
@@ -1658,7 +1658,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "Aerosol Sulfate Mass Mixing Ratio",
+            "long_name": "Instantaneous Sulfate Mass Mixing Ratio",
             "modeling_realm": "aerosol atmosChem",
             "out_name": "mmrso4",
             "positive": "",
@@ -1675,7 +1675,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "Secondary Organic Aerosol Mass Mixing Ratio",
+            "long_name": "Instantaneous Secondary Organic Aerosol Mass Mixing Ratio",
             "modeling_realm": "aerosol atmosChem",
             "out_name": "mmrsoa",
             "positive": "",
@@ -1692,7 +1692,7 @@
                 "alevel",
                 "time1"
             ],
-            "long_name": "Sea-Salt Aerosol Mass Mixing Ratio",
+            "long_name": "Instantaneous Sea Salt Mass Mixing Ratio",
             "modeling_realm": "aerosol atmosChem",
             "out_name": "mmrss",
             "positive": "",
@@ -1706,10 +1706,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "lambda440nm",
-                "time"
+                "time",
+                "lambda440nm"
             ],
-            "long_name": "od440aer at 440nm",
+            "long_name": "Ambient Aerosol Optical Thickness at 440nm",
             "modeling_realm": "aerosol",
             "out_name": "od440aer",
             "positive": "",
@@ -1723,10 +1723,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "lambda550nm",
-                "time"
+                "time",
+                "lambda550nm"
             ],
-            "long_name": "od550dryaer",
+            "long_name": "Dry Aerosol Optical Thickness at 550nm",
             "modeling_realm": "aerosol",
             "out_name": "od550dryaer",
             "positive": "",
@@ -1740,10 +1740,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "lambda870nm",
-                "time"
+                "time",
+                "lambda870nm"
             ],
-            "long_name": "od870aer at 870nm",
+            "long_name": "Ambient Aerosol Optical Thickness at 870nm",
             "modeling_realm": "aerosol",
             "out_name": "od870aer",
             "positive": "",
@@ -1757,10 +1757,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "height2m",
-                "time"
+                "time",
+                "height2m"
             ],
-            "long_name": "sconcdust",
+            "long_name": "Near-Surface Black Carbon Mass Concentration",
             "modeling_realm": "aerosol",
             "out_name": "sconcbc",
             "positive": "",
@@ -1774,10 +1774,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "height2m",
-                "time"
+                "time",
+                "height2m"
             ],
-            "long_name": "sconcdust",
+            "long_name": "Near-Surface Dust Mass Concentration",
             "modeling_realm": "aerosol",
             "out_name": "sconcdust",
             "positive": "",
@@ -1791,10 +1791,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "height2m",
-                "time"
+                "time",
+                "height2m"
             ],
-            "long_name": "sconcdust",
+            "long_name": "Near-Surface Ammonium Mass Concentration",
             "modeling_realm": "aerosol",
             "out_name": "sconcnh4",
             "positive": "",
@@ -1808,10 +1808,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "height2m",
-                "time"
+                "time",
+                "height2m"
             ],
-            "long_name": "sconcdust",
+            "long_name": "Near-Surface Nitrate Mass Concentration",
             "modeling_realm": "aerosol",
             "out_name": "sconcno3",
             "positive": "",
@@ -1825,10 +1825,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "height2m",
-                "time"
+                "time",
+                "height2m"
             ],
-            "long_name": "sconcdust",
+            "long_name": "Near-Surface Organic Aerosol Mass Concentration",
             "modeling_realm": "aerosol",
             "out_name": "sconcoa",
             "positive": "",
@@ -1842,10 +1842,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "height2m",
-                "time"
+                "time",
+                "height2m"
             ],
-            "long_name": "sconcdust",
+            "long_name": "Near-Surface Sulfate Mass Concentration",
             "modeling_realm": "aerosol",
             "out_name": "sconcso4",
             "positive": "",
@@ -1859,10 +1859,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "height2m",
-                "time"
+                "time",
+                "height2m"
             ],
-            "long_name": "sconcdust",
+            "long_name": "Near-Surface Secondary Organic Aerosol Mass Concentration",
             "modeling_realm": "aerosol",
             "out_name": "sconcsoa",
             "positive": "",
@@ -1876,10 +1876,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "height2m",
-                "time"
+                "time",
+                "height2m"
             ],
-            "long_name": "sconcdust",
+            "long_name": "Near-Surface Sea Salt Mass Concentration",
             "modeling_realm": "aerosol",
             "out_name": "sconcss",
             "positive": "",

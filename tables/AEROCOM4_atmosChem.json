@@ -28,7 +28,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "emimtp",
+            "long_name": "Monoterpene Emission Flux",
             "modeling_realm": "atmosChem",
             "out_name": "emimtp",
             "positive": "",
@@ -45,12 +45,12 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "mtp",
+            "long_name": "Mole Fraction of Monoterpenes",
             "modeling_realm": "atmosChem",
             "out_name": "mtp",
             "positive": "",
             "standard_name": "mole_fraction_of_biogenic_nmvoc_expressed_as_carbon_in_air",
-            "units": "mole mole-1"
+            "units": "mol mol-1"
         },
         "nh3_tavg-al-hxy-u": {
             "cell_measures": "area: areacella",
@@ -62,12 +62,12 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "nh3",
+            "long_name": "Mole Fraction of Ammonia",
             "modeling_realm": "atmosChem",
             "out_name": "nh3",
             "positive": "",
             "standard_name": "mole_fraction_of_ammonia_in_air",
-            "units": "mole mole-1"
+            "units": "mol mol-1"
         }
     }
 }

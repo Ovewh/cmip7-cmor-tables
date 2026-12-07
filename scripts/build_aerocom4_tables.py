@@ -10,13 +10,17 @@ or with --check to verify that the repository is up to date.
 import argparse
 import csv
 import json
+import re
 import sys
 from copy import deepcopy
+from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REQUEST = ROOT / "tables/aerocom4/AeroCom-Phase4-outputrequest-CTRL2026.csv"
 SPEC = ROOT / "tables/aerocom4/aerocom4_variables.csv"
+NORESM_NAMES = ROOT / "tables/aerocom4/NorESM-CAM-output-AeroComPhase4.csv"
+VARIABLES = ROOT / "tables/aerocom4/AeroCom-Phase4-variables-not-in-CMIP7.csv"
 MAPPING = ROOT / "tables/aerocom4/aerocom4_mapping.csv"
 TABLE_DIR = ROOT / "tables"
 
@@ -67,6 +71,12 @@ DERIVED = {
     "rh200hPa": ("hur_tavg-200hPa-hxy-air", "hur", "hur"),
 }
 
+# Analysis columns of the request spreadsheet (columns 14 onwards).
+ANALYSES = (
+    "budgets", "observed-trends", "mmppe", "arctic", "aci-baseline", "convection-cirrus", "erf",
+    "biomass-burning", "npf", "imo2020", "toa-boa", "chemical-composition", "nitrate", "other",
+)
+
 MODES = ("01", "02", "04", "05", "06", "07", "08", "09", "10", "12", "13", "14")
 SCONC = {
     "sconcbc": "mass_concentration_of_black_carbon_dry_aerosol_in_air",
@@ -102,14 +112,14 @@ STANDARD_NAMES = {
     "ec550ss": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
     "ec550rh40aer": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
     "ec550rh85aer": "volume_extinction_coefficient_of_radiative_flux_in_air_due_to_ambient_aerosol_particles",
-    "aernuclrate": "atmosphere_number_content_of_aerosol_particles",
+    "aernuclrate": "number_concentration_of_nucleation_mode_ambient_aerosol_particles_in_air",
     "aoa": "tracer_lifetime",
     "chepmsa": "tendency_of_atmosphere_mass_content_of_methanesulfonic_acid_dry_aerosol_particles_due_to_net_chemical_production",
     "cldhgh": "high_type_cloud_area_fraction",
     "cldlow": "low_type_cloud_area_fraction",
     "cldmed": "medium_type_cloud_area_fraction",
     "conccn<mode>": "number_concentration_of_aerosol_particles_in_air",
-    "conccn3": "number_concentration_of_nucleation_mode_ambient_aerosol_particles_in_air",
+    "conccn3": "number_concentration_of_ambient_aerosol_particles_in_air",
     "conccn10": "number_concentration_of_ambient_aerosol_particles_in_air",
     "conccn60": "number_concentration_of_ambient_aerosol_particles_in_air",
     "conccn100": "number_concentration_of_ambient_aerosol_particles_in_air",
@@ -125,7 +135,7 @@ STANDARD_NAMES = {
     "loadlt1ss": "atmosphere_mass_content_of_seasalt_dry_aerosol_particles",
     "loadlt25du": "atmosphere_mass_content_of_dust_dry_aerosol_particles",
     "loadlt25ss": "atmosphere_mass_content_of_seasalt_dry_aerosol_particles",
-    "loadmsa": "atmosphere_mass_content_of_sulfur_dioxide",
+    "loadmsa": "atmosphere_mass_content_of_sulfate_dry_aerosol_particles",
     "loadnh3": "atmosphere_mass_content_of_ammonia",
     "loadso2": "atmosphere_mass_content_of_sulfur_dioxide",
     "mmr<mode>": "mass_fraction_of_pm10_dry_aerosol_particles_in_air",
@@ -134,8 +144,143 @@ STANDARD_NAMES = {
     "nh3": "mole_fraction_of_ammonia_in_air",
     "reffclitop": "effective_radius_of_stratiform_cloud_ice_particles",
     "rho": "air_density",
-    "shiptrack_nd": "atmosphere_number_content_of_cloud_droplets",
+    "shiptrack_nd": "number_concentration_of_cloud_liquid_water_particles_in_air_at_liquid_water_cloud_top",
 }
+
+SPECIES = {
+    "bc": "Black Carbon", "dust": "Dust", "no3": "Nitrate", "oa": "Organic Aerosol",
+    "so4": "Sulfate", "ss": "Sea Salt", "nh4": "Ammonium", "soa": "Secondary Organic Aerosol",
+}
+
+# (title, description) written by hand, keyed by out_name.  Derived variants
+# of CMIP7 variables are keyed by branded name in DERIVED_TEXT instead.
+TEXT = {
+    "abs440aer": ("Ambient Aerosol Absorption Optical Thickness at 440nm",
+                  "Column absorption optical thickness of ambient aerosol at 440 nm (an AERONET wavelength)."),
+    "abs870aer": ("Ambient Aerosol Absorption Optical Thickness at 870nm",
+                  "Column absorption optical thickness of ambient aerosol at 870 nm (an AERONET wavelength)."),
+    "abs550dryaer": ("Dry Aerosol Absorption Optical Thickness at 550nm",
+                     "Column absorption optical thickness at 550 nm of the aerosol particles computed at zero relative humidity (dry)."),
+    "od440aer": ("Ambient Aerosol Optical Thickness at 440nm",
+                 "Column optical thickness of ambient aerosol at 440 nm (an AERONET wavelength)."),
+    "od870aer": ("Ambient Aerosol Optical Thickness at 870nm",
+                 "Column optical thickness of ambient aerosol at 870 nm (an AERONET wavelength)."),
+    "od550dryaer": ("Dry Aerosol Optical Thickness at 550nm",
+                    "Column extinction optical thickness at 550 nm of the aerosol particles computed at zero relative humidity (dry)."),
+    "ac550aer": ("Aerosol Absorption Coefficient at 550nm",
+                 "Volume absorption coefficient of ambient aerosol at 550 nm on model levels."),
+    "ac550bc": ("Black Carbon Aerosol Absorption Coefficient at 550nm",
+                "Volume absorption coefficient at 550 nm of black carbon aerosol on model levels."),
+    "ac550dryaer": ("Dry Aerosol Absorption Coefficient at 550nm",
+                    "Volume absorption coefficient at 550 nm of dry aerosol (zero relative humidity) on model levels."),
+    "ac550rh40aer": ("Aerosol Absorption Coefficient at 550nm and 40 percent Relative Humidity",
+                     "Volume absorption coefficient at 550 nm of aerosol equilibrated at 40 percent relative humidity, in the lowest model level."),
+    "ac550rh85aer": ("Aerosol Absorption Coefficient at 550nm and 85 percent Relative Humidity",
+                     "Volume absorption coefficient at 550 nm of aerosol equilibrated at 85 percent relative humidity, in the lowest model level."),
+    "ec550bc": ("Black Carbon Aerosol Extinction Coefficient at 550nm",
+                "Volume extinction coefficient at 550 nm of black carbon aerosol on model levels."),
+    "ec550dryaer": ("Dry Aerosol Extinction Coefficient at 550nm",
+                    "Volume extinction coefficient at 550 nm of dry aerosol (zero relative humidity) on model levels."),
+    "ec550dust": ("Dust Aerosol Extinction Coefficient at 550nm",
+                  "Volume extinction coefficient at 550 nm of dust aerosol on model levels."),
+    "ec550no3": ("Nitrate Aerosol Extinction Coefficient at 550nm",
+                 "Volume extinction coefficient at 550 nm of nitrate aerosol on model levels."),
+    "ec550oa": ("Organic Aerosol Extinction Coefficient at 550nm",
+                "Volume extinction coefficient at 550 nm of organic aerosol on model levels."),
+    "ec550so4": ("Sulfate Aerosol Extinction Coefficient at 550nm",
+                 "Volume extinction coefficient at 550 nm of sulfate aerosol on model levels."),
+    "ec550ss": ("Sea Salt Aerosol Extinction Coefficient at 550nm",
+                "Volume extinction coefficient at 550 nm of sea salt aerosol on model levels."),
+    "ec550rh40aer": ("Aerosol Extinction Coefficient at 550nm and 40 percent Relative Humidity",
+                     "Volume extinction coefficient at 550 nm of aerosol equilibrated at 40 percent relative humidity, in the lowest model level."),
+    "ec550rh85aer": ("Aerosol Extinction Coefficient at 550nm and 85 percent Relative Humidity",
+                     "Volume extinction coefficient at 550 nm of aerosol equilibrated at 85 percent relative humidity, in the lowest model level."),
+    "aernuclrate": ("Aerosol Particle Nucleation Rate",
+                    "Instantaneous rate of new aerosol particle formation by nucleation per unit volume, on model levels."),
+    "aoa": ("Age of Air", "Mean age of air (tracer lifetime) on model levels."),
+    "chepmsa": ("Net Chemical Production of Methanesulfonic Acid Aerosol",
+                "Net chemical production of methanesulfonic acid in dry aerosol particles, on model levels."),
+    "cldhgh": ("High-Level Cloud Area Fraction", "Cloud area fraction for clouds at high levels, as seen from the top of the atmosphere."),
+    "cldmed": ("Mid-Level Cloud Area Fraction", "Cloud area fraction for clouds at middle levels, as seen from the top of the atmosphere."),
+    "cldlow": ("Low-Level Cloud Area Fraction", "Cloud area fraction for clouds at low levels, as seen from the top of the atmosphere."),
+    "conccn3": ("Aerosol Number Concentration above 3nm Diameter",
+                "Number concentration of ambient aerosol particles with diameter larger than 3 nm, instantaneous on model levels."),
+    "conccn10": ("Aerosol Number Concentration above 10nm Diameter",
+                 "Number concentration of ambient aerosol particles with diameter larger than 10 nm, instantaneous on model levels."),
+    "conccn60": ("Aerosol Number Concentration above 60nm Diameter",
+                 "Number concentration of ambient aerosol particles with diameter larger than 60 nm, instantaneous on model levels."),
+    "conccn100": ("Aerosol Number Concentration above 100nm Diameter",
+                  "Number concentration of ambient aerosol particles with diameter larger than 100 nm, instantaneous on model levels."),
+    "conccn500": ("Aerosol Number Concentration above 500nm Diameter",
+                  "Number concentration of ambient aerosol particles with diameter larger than 500 nm, instantaneous on model levels."),
+    "dh": ("Model Layer Thickness", "Thickness of each model layer."),
+    "emimtp": ("Monoterpene Emission Flux", "Surface emission flux of monoterpenes."),
+    "iccice": ("Ice Cloud Fraction (Satellite Simulated)", "Ice cloud fraction as seen by a satellite simulator."),
+    "iccliq": ("Liquid Cloud Fraction (Satellite Simulated)", "Liquid cloud fraction as seen by a satellite simulator."),
+    "icncvert": ("In-Cloud Ice Crystal Number, Column", "In-cloud ice crystal number integrated over the atmospheric column."),
+    "loaddms": ("Load of Dimethyl Sulfide", "Vertically integrated mass of dimethyl sulfide (DMS) in the atmospheric column."),
+    "loadhno3": ("Load of Nitric Acid", "Vertically integrated mass of nitric acid (HNO3) in the atmospheric column."),
+    "loadlt10du": ("Load of Dust Aerosol below 10um Diameter", "Vertically integrated mass of dust aerosol with diameter below 10 um."),
+    "loadlt1du": ("Load of Dust Aerosol below 1um Diameter", "Vertically integrated mass of dust aerosol with diameter below 1 um."),
+    "loadlt25du": ("Load of Dust Aerosol below 2.5um Diameter", "Vertically integrated mass of dust aerosol with diameter below 2.5 um."),
+    "loadlt1ss": ("Load of Sea Salt Aerosol below 1um Diameter", "Vertically integrated mass of sea salt aerosol with diameter below 1 um."),
+    "loadlt25ss": ("Load of Sea Salt Aerosol below 2.5um Diameter", "Vertically integrated mass of sea salt aerosol with diameter below 2.5 um."),
+    "loadmsa": ("Load of Methanesulfonic Acid Aerosol", "Vertically integrated mass of methanesulfonic acid (MSA) in aerosol particles."),
+    "loadnh3": ("Load of Ammonia", "Vertically integrated mass of ammonia (NH3) in the atmospheric column."),
+    "loadso2": ("Load of Sulfur Dioxide", "Vertically integrated mass of sulfur dioxide (SO2) in the atmospheric column."),
+    "mmrco50": ("Mole Fraction of CO with Fixed 50-Day Lifetime",
+                "Artificial carbon monoxide tracer with a fixed surface-layer mixing ratio of 100 ppbv over 30N-50N and a uniform fixed 50-day exponential decay."),
+    "mtp": ("Mole Fraction of Monoterpenes", "Mole fraction of monoterpenes in air on model levels."),
+    "nh3": ("Mole Fraction of Ammonia", "Mole fraction of ammonia (NH3) in air on model levels."),
+    "reffclitop": ("Ice Crystal Effective Radius at Cloud Top", "Effective radius of cloud ice crystals at cloud top."),
+    "rho": ("Air Density", "Density of air on model levels."),
+    "shiptracknd": ("Cloud-Top Droplet Number Concentration in Ship Tracks",
+                    "Cloud-top droplet number concentration in a ship track, from a second activation calculation including extra ship aerosol."),
+}
+
+DERIVED_TEXT = {
+    "co_tpt-al-hxy-u": ("Instantaneous Mole Fraction of Carbon Monoxide", "Instantaneous mole fraction of carbon monoxide in air on model levels."),
+    "mcu_tavg-500hPa-hxy-air": ("Convective Updraft Mass Flux at 500hPa", "Convective updraft mass flux interpolated to 500 hPa."),
+    "hur_tavg-200hPa-hxy-air": ("Relative Humidity at 200hPa", "Relative humidity at 200 hPa, the approximate level of convective outflow."),
+    "ua_tavg-200hPa-hxy-air": ("Eastward Wind at 200hPa", "Time-mean eastward (zonal) wind at 200 hPa."),
+    "va_tavg-200hPa-hxy-air": ("Northward Wind at 200hPa", "Time-mean northward (meridional) wind at 200 hPa."),
+}
+INSTANT_NAMES = {
+    "mmraerh2o": "Aerosol Water", "mmrbc": "Elemental Carbon", "mmrdust": "Dust", "mmrnh4": "Ammonium",
+    "mmrno3": "Nitrate", "mmroa": "Particulate Organic Matter", "mmrso4": "Sulfate",
+    "mmrsoa": "Secondary Organic Aerosol", "mmrss": "Sea Salt",
+}
+
+
+def text_for(out_name, key=None):
+    """(title, description) for a new or derived AEROCOM4 variable."""
+    if key in DERIVED_TEXT:
+        return DERIVED_TEXT[key]
+    if out_name in TEXT:
+        return TEXT[out_name]
+    if out_name in INSTANT_NAMES:
+        name = INSTANT_NAMES[out_name]
+        return (f"Instantaneous {name} Mass Mixing Ratio",
+                f"Instantaneous mass mixing ratio of {name.lower()} on model levels (3-hourly snapshots).")
+    if out_name.startswith("conccnmode"):
+        mode = out_name[-2:]
+        return (f"Aerosol Number Concentration in Mode {mode}",
+                f"Number concentration of aerosol particles in OsloAero mode {mode}, instantaneous on model levels.")
+    if out_name.startswith("mmrmode"):
+        mode = out_name[-2:]
+        return (f"Aerosol Mass Mixing Ratio in Mode {mode}",
+                f"Total aerosol mass mixing ratio in OsloAero mode {mode} on model levels.")
+    if out_name.startswith("sconc"):
+        name = SPECIES[out_name[5:]]
+        return (f"Near-Surface {name} Mass Concentration",
+                f"Near-surface mass concentration of {name.lower()} aerosol.")
+    if out_name.startswith("ccn"):
+        pct = {"005": "0.05", "008": "0.08", "012": "0.12", "03": "0.3", "045": "0.45",
+               "06": "0.6", "075": "0.75"}[out_name[3:]]
+        return (f"CCN concentration at {pct} percent supersaturation",
+                f"Cloud condensation nuclei number concentration at {pct} percent supersaturation, on model levels.")
+    raise KeyError(out_name)
+
 
 ATMOS_NAMES = {"cldhgh", "cldlow", "cldmed", "icc", "icnc_vert", "reffclitop", "rho", "dh", "shiptrack_nd"}
 CHEM_NAMES = {"mtp", "nh3", "emimtp"}
@@ -165,11 +310,13 @@ def request_rows():
         if number < 6 or not row or not row[0].strip() or row[5].strip() == "Coordinate":
             continue
         req = set()
-        for value in row[13:]:
+        analyses = []
+        for slug, value in zip(ANALYSES, row[13:]):
             if value.strip():
                 if value.strip() not in REQUEST_CODES:
                     raise ValueError(f"row {number}: unknown request {value.strip()!r}")
                 req.add(REQUEST_CODES[value.strip()])
+                analyses.append((slug, REQUEST_CODES[value.strip()]))
         result.append({
             "csv_row": number,
             "name": row[0].strip(),
@@ -178,6 +325,8 @@ def request_rows():
             "comment": row[4].strip(),
             "dimensions": row[5].strip(),
             "requests": req,
+            "analyses": analyses,
+            "core": "Y" in row[12],
         })
     return result
 
@@ -218,44 +367,32 @@ def entry_new(row, out_name, inst=False, extra_axis=None, vertical=None, units=N
     if not source_std:
         source_std = row["standard_name"]
     unit = units or row["units"] or "1"
-    unit = {"%": "1", "ms-1": "m s-1", "m": "kg kg-1" if row["name"] == "mmr<mode>" else "m"}.get(unit, unit)
+    unit = {"%": "1", "ms-1": "m s-1", "mole mole-1": "mol mol-1"}.get(unit, unit)
     temporal = "tpt" if inst else "tavg"
-    dims = row["dimensions"]
-    if dims == "3D":
+    time_dim = "time1" if inst else "time"
+    if row["dimensions"] == "3D":
         vertical = vertical or "al"
-        dimensions = ["longitude", "latitude", "alevel"]
+        dimensions = ["longitude", "latitude", "alevel", time_dim]
     else:
         vertical = vertical or "u"
-        dimensions = ["longitude", "latitude"]
+        dimensions = ["longitude", "latitude", time_dim]
     if extra_axis:
+        # CMIP7 convention: singleton coordinates follow time.
         dimensions.append(extra_axis)
-        if vertical == "u":
-            vertical = (
-                "h2m" if extra_axis == "height2m"
-                else {"lambda440nm": "u", "lambda870nm": "u"}.get(extra_axis, "u")
-            )
-    dimensions.append("time1" if inst else "time")
-    # Stable CMIP ordering: singleton diagnostics precede time.
-    if extra_axis:
-        dimensions.remove("time1" if inst else "time")
-        dimensions.append("time1" if inst else "time")
+        if extra_axis == "height2m":
+            vertical = "h2m"
     key = f"{out_name}_{temporal}-{vertical}-hxy-u"
     comment = "AeroCom Phase 4 diagnostic"
     if row["comment"]:
         comment += f": {row['comment']}"
     if extra_comment:
         comment += f"; {extra_comment}"
-    long_name = row["name"]
-    if extra_axis == "lambda440nm":
-        long_name += " at 440nm"
-    elif extra_axis == "lambda870nm":
-        long_name += " at 870nm"
     return key, {
         "cell_measures": "area: areacella",
         "cell_methods": "area: mean time: point" if inst else "area: time: mean",
         "comment": comment,
         "dimensions": dimensions,
-        "long_name": long_name,
+        "long_name": text_for(out_name)[0],
         "modeling_realm": realm or "aerosol",
         "out_name": out_name,
         "positive": "",
@@ -269,6 +406,163 @@ def make_axis(template, value, long_name):
     axis["long_name"] = long_name
     axis["value"] = str(value)
     return axis
+
+
+CSV_COLUMNS = [
+    "NorESM3 name (dependency)", "NOTES", "CMIP7 Compound Name", "Branded Variable Name", "Physical Parameter",
+    "Units (from Physical Parameter)", "CF Standard Name (from Physical Parameter)", "Title",
+    "Description", "Spatial Shape", "Extra dimensions", "Coordinates", "Type",
+    "Modelling Realm - Primary", "Modelling Realm - Secondary", "Dimensions", "CMIP7 Freq.",
+    "Processing Note", "Positive Direction", "Provenance", "Temporal Shape", "Cell Methods",
+    "Cell Measures", "ESM-BCV 1.4", "CMIP7 Variable Groups", "Opportunity (from CMIP7 Variable Groups)",
+    "Experiment Groups (from Opportunity)", "List of Experiments", "Flag values", "Flag meanings",
+    "Disambiguation", "Temporal Sampling Rate", "Horizontal Mesh", "Vertical Dimension", "Size",
+    "Conditional", "Region", "CF Standard Name (from Coordinates)", "Variable Status",
+    "Physical Parameter Status", "Flag - known issue", "Branded Variable Name status", "UID",
+]
+REQUEST_NOTE_FIXES = {
+    "ua200": "The AeroCom comment calls this the meridional wind; it is the eastward (zonal) wind.",
+    "va200": "The AeroCom comment calls this the zonal wind; it is the northward (meridional) wind.",
+}
+SAMPLING_RATE = {"mon": 120, "day": 3650, "yr": 10, "6hr": 14600, "3hr": 29200, "1hr": 87600}
+SPATIAL_SHAPE = {
+    "al": "Global field on model atmosphere levels",
+    "alh": "Global field on model atmosphere half-levels",
+}
+HORIZONTAL_MESH = 68400
+MODEL_LEVELS = 60
+
+
+def size_string(levels, rate):
+    """Millions of values per 10 years, formatted like the CMIP7 table (comma decimal)."""
+    size = Decimal(HORIZONTAL_MESH * levels * rate) / Decimal(10 ** 6)
+    return format(size.normalize(), "f").replace(".", ",")
+
+
+def load_noresm_names():
+    """AeroCom name -> (dependency name, Sara's suggestion) from the NorESM CAM output mapping."""
+    with NORESM_NAMES.open(newline="") as fh:
+        records = list(csv.reader(fh))
+    if records[0][1:3] != ["Sara suggestions", "NorESM3 name (dependency)"]:
+        raise ValueError(f"{NORESM_NAMES}: columns 2-3 are not the suggestion and dependency names")
+    names = {}
+    for record in records[1:]:
+        value = (record[2].strip(), record[1].strip())
+        if not any(value):
+            continue
+        if names.setdefault(record[0].strip(), value) != value:
+            raise ValueError(f"{NORESM_NAMES}: conflicting NorESM names for {record[0]}")
+    return names
+
+
+def noresm_name(noresm_names, aerocom_name, out_name):
+    """NorESM3 name(s) for a variable: the dependency name, then Sara's suggestion.
+
+    `NCONC01,...NCONC14` for conccn<mode> is a per-mode range, so each mode gets its own name.
+    """
+    dependency, suggestion = noresm_names.get(aerocom_name, ("", ""))
+    if aerocom_name == "conccn<mode>":
+        suggestion = f"NCONC{out_name[-2:]}"
+    tokens = lambda text: {t.strip() for t in text.split(",")}
+    if not dependency or tokens(dependency) <= tokens(suggestion):
+        return suggestion or dependency
+    if not suggestion or tokens(suggestion) <= tokens(dependency):
+        return dependency
+    return f"{dependency}, {suggestion}"
+
+
+def variables_csv_rows(tables, mapping, rows, coord, noresm_names):
+    """Rows for the AeroCom variables that are not in the CMIP7 data request."""
+    by_number = {r["csv_row"]: r for r in rows}
+    result = []
+    for m in mapping:
+        if m["action"] not in ("new", "derive"):
+            continue
+        table = tables[m["table"]]
+        key = m["branded_key"]
+        entry = table["variable_entry"][key]
+        out_name, temporal, vertical, _, _ = temporal_parts(key)
+        request = by_number[m["csv_row"]]
+        instantaneous = temporal == "tpt"
+
+        groups = {}
+        for slug, (freq, inst) in request["analyses"]:
+            if inst == instantaneous:
+                groups.setdefault(freq, set()).add(f"aerocom4_{slug}")
+        unrequested = not groups
+        if unrequested:
+            groups = {"mon": {"aerocom4_unrequested"}}
+        if request["core"]:
+            for names in groups.values():
+                names.add("aerocom4_core")
+
+        axes = {**coord, **table.get("axis_entry", {})}
+        singletons = [d for d in entry["dimensions"] if axes.get(d, {}).get("value", "") != ""]
+        realms = entry["modeling_realm"].split()
+        levels = MODEL_LEVELS if {"alevel", "alevhalf"} & set(entry["dimensions"]) else 1
+        name = m["aerocom_name"]
+        physical = out_name if "<" in name or name in ("icc", "sconcdust") else name
+
+        notes = f"AeroCom request row {m['csv_row']}: {name}"
+        if request["comment"]:
+            notes += f" ({request['comment']})"
+        processing = []
+        if m["action"] == "derive":
+            processing.append(
+                f"{out_name} exists in the CMIP7 data request, but not with this sampling or level."
+            )
+        if unrequested:
+            processing.append("No analysis column requests this variable; monthly mean assumed.")
+        if not re.fullmatch(r"[a-z0-9_.<>]+", request["standard_name"]):
+            processing.append("The AeroCom standard-name field is free text; a CF name was chosen here.")
+        elif request["standard_name"] != entry["standard_name"]:
+            processing.append(
+                f"AeroCom standard name '{request['standard_name']}' differs from the CF name used here."
+            )
+        if name in REQUEST_NOTE_FIXES:
+            processing.append(REQUEST_NOTE_FIXES[name])
+        title, description = text_for(out_name, key)
+
+        for freq in sorted(groups, key=SAMPLING_RATE.get):
+            rate = SAMPLING_RATE[freq]
+            result.append({
+                "NorESM3 name (dependency)": noresm_name(noresm_names, name, out_name),
+                "NOTES": notes,
+                "CMIP7 Compound Name": f"{realms[0]}.{out_name}.{key.split('_', 1)[1]}.{freq}.glb",
+                "Branded Variable Name": key,
+                "Physical Parameter": physical,
+                "Units (from Physical Parameter)": entry["units"],
+                "CF Standard Name (from Physical Parameter)": entry["standard_name"],
+                "Title": title,
+                "Description": description,
+                "Spatial Shape": SPATIAL_SHAPE.get(vertical, "Global field (single level)"),
+                "Coordinates": ",".join(singletons),
+                "Type": "real",
+                "Modelling Realm - Primary": realms[0],
+                "Modelling Realm - Secondary": ",".join(realms[1:]),
+                "Dimensions": ", ".join(entry["dimensions"]),
+                "CMIP7 Freq.": freq,
+                "Processing Note": " ".join(processing),
+                "Positive Direction": entry["positive"],
+                "Provenance": "AeroCom Phase 4 CTRL 2026 output request",
+                "Temporal Shape": "time-point" if instantaneous else "time-intv",
+                "Cell Methods": entry["cell_methods"],
+                "Cell Measures": entry["cell_measures"],
+                "CMIP7 Variable Groups": ",".join(sorted(groups[freq])),
+                "Opportunity (from CMIP7 Variable Groups)": "AeroCom Phase 4 CTRL 2026 output request",
+                "Experiment Groups (from Opportunity)": "aerocom4",
+                "Temporal Sampling Rate": rate,
+                "Horizontal Mesh": HORIZONTAL_MESH,
+                "Vertical Dimension": levels,
+                "Size": size_string(levels, rate),
+                "Region": "glb",
+                "CF Standard Name (from Coordinates)": ",".join(axes[d]["standard_name"] for d in singletons),
+                "Variable Status": "New",
+                "Physical Parameter Status": "New" if m["action"] == "new" else "Existing physical parameter",
+                "Branded Variable Name status": "Provisional - discussion required",
+            })
+    result.sort(key=lambda r: (r["Branded Variable Name"], SAMPLING_RATE[r["CMIP7 Freq."]]))
+    return result
 
 
 def build(preserve_existing=True):
@@ -325,9 +619,10 @@ def build(preserve_existing=True):
                 ]
                 if temporal_parts(new_key)[2] not in ("al", "alh", "u"):
                     pressure = temporal_parts(new_key)[2]
-                    entry["dimensions"].insert(2, f"p{pressure[:-3]}")
+                    entry["dimensions"].append(f"p{pressure[:-3]}")
                 entry["cell_methods"] = "area: time: mean"
             entry["cell_measures"] = "area: areacella"
+            entry["long_name"] = text_for(out_name, new_key)[0]
             realm = table.removeprefix("CMIP7_").removesuffix(".json")
             all_new[new_key] = (f"AEROCOM4_{realm}.json", entry)
             req = inst_req if temporal == "tpt" else avg_req
@@ -431,7 +726,7 @@ def build(preserve_existing=True):
             elif name == "icnc_vert":
                 units = "m-2"
             elif name == "shiptrack_nd":
-                units = "m-2"
+                units = "m-3"
             if name == "mmrco50":
                 comment = "Artificial carbon monoxide tracer with a fixed 50-day lifetime"
             elif name == "icnc_vert":
@@ -467,7 +762,7 @@ def build(preserve_existing=True):
         axes[axis_name] = make_axis(coord["hur100p2pct"], value, f"Relative Humidity {value} percent")
     for number in ("3", "10", "60", "100", "500"):
         axis = make_axis(coord["lambda550nm"], number, f"Aerosol Particle Diameter {number} nanometers")
-        axis.update(out_name="diameter", standard_name="aerosol_particle_diameter", units="nm")
+        axis.update(out_name="diameter", standard_name="ambient_aerosol_particle_diameter", units="nm")
         axes[f"diameter{number}nm"] = axis
 
     for table_name in (f"AEROCOM4_{realm}.json" for realm in ("aerosol", "atmos", "atmosChem")):
@@ -497,7 +792,8 @@ def build(preserve_existing=True):
 
     mapping.sort(key=lambda r: (r["csv_row"], r["branded_key"]))
     spec.sort(key=lambda r: (r["csv_row"], r["branded_keys"]))
-    return tables, mapping, spec
+    variables = variables_csv_rows(tables, mapping, rows, coord, load_noresm_names())
+    return tables, mapping, spec, variables
 
 
 def write_csv(path, rows, fields):
@@ -515,7 +811,7 @@ def main():
     parser.add_argument("--force", action="store_true",
                         help="replace hand-edited AEROCOM4 axes and entries")
     args = parser.parse_args()
-    tables, mapping, spec = build(preserve_existing=not args.force)
+    tables, mapping, spec, variables = build(preserve_existing=not args.force)
     outputs = {
         TABLE_DIR / name: json.dumps(table, indent=4, sort_keys=True) + "\n"
         for name, table in tables.items()
@@ -528,6 +824,7 @@ def main():
         SPEC, spec,
         ["csv_row", "aerocom_name", "action", "realm", "branded_keys", "frequency"],
     )
+    outputs[VARIABLES] = write_csv(VARIABLES, variables, CSV_COLUMNS)
     stale = [path for path, content in outputs.items()
              if not path.exists() or path.read_text() != content]
     if args.check:

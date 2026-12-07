@@ -8,12 +8,27 @@ tables without modifying upstream `CMIP7_*.json` files.
 
 - `AeroCom-Phase4-outputrequest-CTRL2026.csv`: original AeroCom output
   request (moved here to give the build a stable input path).
+- `NorESM-CAM-output-AeroComPhase4.csv`: mapping of AeroCom variables to
+  NorESM3 (CAM) output names, an input of the generator.
 - `aerocom4_variables.csv`: curated classification of every variable row as
   an unchanged CMIP7 entry, a CMIP7 alias, an entry derived from CMIP7, or a
   new AEROCOM4 entry.
 - `aerocom4_mapping.csv`: AeroCom name to CMOR table and branded variable
   lookup. `csv_row` is the 1-based `csv.reader` record number. Frequencies
   use CMIP7 frequency IDs.
+- `AeroCom-Phase4-variables-not-in-CMIP7.csv`: the AeroCom variables that are
+  not in the CMIP7 data request, in the column layout of the CMIP7 data
+  request variables CSV (the CMIP6 and `NorESM3 name V1.0 table` columns are
+  left out). `NorESM3 name (dependency)` is filled from
+  `NorESM-CAM-output-AeroComPhase4.csv` by AeroCom name: the file's dependency
+  name, then its `Sara suggestions` (both, if different; `conccn<mode>` gets
+  its own `NCONCNN` per mode). One row
+  per variable and requested frequency; `CMIP7 Variable Groups` lists the
+  AeroCom analyses requesting it (`aerocom4_unrequested` if none does, in
+  which case monthly is assumed). Titles and descriptions are written by hand
+  in `scripts/build_aerocom4_tables.py` (`TEXT`), and the CSV is regenerated
+  with the tables. `UID` and `List of Experiments` are empty, as the request
+  does not define them.
 - `../AEROCOM4_aerosol.json`, `../AEROCOM4_atmos.json` and
   `../AEROCOM4_atmosChem.json`: generated CMOR tables.
 

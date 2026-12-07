@@ -28,7 +28,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "cldhgh",
+            "long_name": "High-Level Cloud Area Fraction",
             "modeling_realm": "atmos",
             "out_name": "cldhgh",
             "positive": "",
@@ -44,7 +44,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "cldlow",
+            "long_name": "Low-Level Cloud Area Fraction",
             "modeling_realm": "atmos",
             "out_name": "cldlow",
             "positive": "",
@@ -60,7 +60,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "cldmed",
+            "long_name": "Mid-Level Cloud Area Fraction",
             "modeling_realm": "atmos",
             "out_name": "cldmed",
             "positive": "",
@@ -77,7 +77,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "dh",
+            "long_name": "Model Layer Thickness",
             "modeling_realm": "atmos",
             "out_name": "dh",
             "positive": "",
@@ -91,10 +91,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "p200",
-                "time"
+                "time",
+                "p200"
             ],
-            "long_name": "Relative humidity at 700 hPa",
+            "long_name": "Relative Humidity at 200hPa",
             "modeling_realm": "atmos",
             "out_name": "hur",
             "positive": "",
@@ -110,7 +110,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "icc",
+            "long_name": "Ice Cloud Fraction (Satellite Simulated)",
             "modeling_realm": "atmos",
             "out_name": "iccice",
             "positive": "",
@@ -126,7 +126,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "icc",
+            "long_name": "Liquid Cloud Fraction (Satellite Simulated)",
             "modeling_realm": "atmos",
             "out_name": "iccliq",
             "positive": "",
@@ -142,7 +142,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "icnc_vert",
+            "long_name": "In-Cloud Ice Crystal Number, Column",
             "modeling_realm": "atmos",
             "out_name": "icncvert",
             "positive": "",
@@ -156,10 +156,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "p500",
-                "time"
+                "time",
+                "p500"
             ],
-            "long_name": "Convective Updraft Mass Flux",
+            "long_name": "Convective Updraft Mass Flux at 500hPa",
             "modeling_realm": "atmos",
             "out_name": "mcu",
             "positive": "up",
@@ -175,7 +175,7 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "reffclitop",
+            "long_name": "Ice Crystal Effective Radius at Cloud Top",
             "modeling_realm": "atmos",
             "out_name": "reffclitop",
             "positive": "",
@@ -192,7 +192,7 @@
                 "alevel",
                 "time"
             ],
-            "long_name": "rho",
+            "long_name": "Air Density",
             "modeling_realm": "atmos",
             "out_name": "rho",
             "positive": "",
@@ -208,12 +208,12 @@
                 "latitude",
                 "time"
             ],
-            "long_name": "shiptrack_nd",
+            "long_name": "Cloud-Top Droplet Number Concentration in Ship Tracks",
             "modeling_realm": "atmos",
             "out_name": "shiptracknd",
             "positive": "",
-            "standard_name": "atmosphere_number_content_of_cloud_droplets",
-            "units": "m-2"
+            "standard_name": "number_concentration_of_cloud_liquid_water_particles_in_air_at_liquid_water_cloud_top",
+            "units": "m-3"
         },
         "ua_tavg-200hPa-hxy-air": {
             "cell_measures": "area: areacella",
@@ -222,10 +222,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "p200",
-                "time"
+                "time",
+                "p200"
             ],
-            "long_name": "3-hourly u-wind at 100m",
+            "long_name": "Eastward Wind at 200hPa",
             "modeling_realm": "atmos",
             "out_name": "ua",
             "positive": "",
@@ -239,10 +239,10 @@
             "dimensions": [
                 "longitude",
                 "latitude",
-                "p200",
-                "time"
+                "time",
+                "p200"
             ],
-            "long_name": "3-hourly v-wind at 100m",
+            "long_name": "Northward Wind at 200hPa",
             "modeling_realm": "atmos",
             "out_name": "va",
             "positive": "",

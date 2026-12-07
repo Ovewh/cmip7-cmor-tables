@@ -63,6 +63,12 @@ def test_axis_entries_only_add_new_coordinates(aerocom4_tables, cmip7_coordinate
         assert axis["standard_name"] and axis["units"] and axis["out_name"], name
 
 
+@pytest.mark.parametrize("table", [p.name for p in aerocom4_table_paths()])
+def test_axis_standard_names_are_valid_cf(aerocom4_tables, cf_standard_names, table):
+    for name, axis in aerocom4_tables[table].get("axis_entry", {}).items():
+        assert axis["standard_name"] in cf_standard_names, f"{name}: {axis['standard_name']}"
+
+
 def test_no_branded_key_clashes_with_cmip7(aerocom4_tables, cmip7_tables):
     upstream = {k for entries in cmip7_tables.values() for k in entries}
     ours = [k for t in aerocom4_tables.values() for k in t.get("variable_entry", {})]
